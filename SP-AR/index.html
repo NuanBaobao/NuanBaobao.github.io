@@ -44,6 +44,8 @@
     <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 3 21 12 6 21Z" fill="currentColor" stroke="none"/></symbol>
     <symbol id="i-pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14M16 5v14"/></symbol>
     <symbol id="i-replay" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 4v7h7"/></symbol>
+    <symbol id="i-volume" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9q3 3 0 6m3-9q6 6 0 12"/></symbol>
+    <symbol id="i-muted" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 10l5 5m0-5-5 5"/></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24"><path d="M2 8H22M2 16H22"/></symbol>
     <symbol id="i-copy" viewBox="0 0 24 24"><rect width="13" height="14" x="8" y="8" rx="2"/><path d="M4 16H2V3a1 1 0 0 1 1-1h12v2"/></symbol>
   </svg>
@@ -95,12 +97,13 @@
             <span><sup>3</sup>Tongji University</span>
           </div>
           <div class="buttons">
-            <a class="button primary" href="https://openreview.net/forum?id=o6IsUtKlgQ" target="_blank" rel="noopener"><svg aria-hidden="true" class="icon"><use href="#i-openreview"/></svg>OpenReview</a>
+            <a class="button primary" id="watch-video" href="#video" aria-haspopup="dialog" aria-controls="video">
+              <svg aria-hidden="true" class="icon"><use href="#i-play"/></svg>Watch Video <span>4:30</span>
+            </a>
+            <a class="button" href="https://openreview.net/forum?id=o6IsUtKlgQ" target="_blank" rel="noopener"><svg aria-hidden="true" class="icon"><use href="#i-openreview"/></svg>OpenReview</a>
             <a class="button" href="https://github.com/CVL-UESTC/SP-AR" target="_blank" rel="noopener"><svg aria-hidden="true" class="icon"><use href="#i-arxiv"/></svg>arXiv</a>
-            <span class="model-links">
-              <a class="button" href="https://github.com/CVL-UESTC/SP-AR" target="_blank" rel="noopener"><svg aria-hidden="true" class="icon"><use href="#i-code"/></svg>Code</a>
-              <a class="button" href="https://huggingface.co/CVLUESTC/SP-AR" target="_blank" rel="noopener"><svg aria-hidden="true" class="icon"><use href="#i-weights"/></svg>Weights</a>
-            </span>
+            <a class="button" href="https://github.com/CVL-UESTC/SP-AR" target="_blank" rel="noopener"><svg aria-hidden="true" class="icon"><use href="#i-code"/></svg>Code</a>
+            <a class="button" href="https://huggingface.co/CVLUESTC/SP-AR" target="_blank" rel="noopener"><svg aria-hidden="true" class="icon"><use href="#i-weights"/></svg>Weights</a>
           </div>
         </div>
         <a class="scroll-hint micro" href="#method"><span><svg aria-hidden="true" class="icon down"><use href="#i-arrow"/></svg></span>Explore the method</a>
@@ -341,6 +344,25 @@ GPU_IDS=0 AR_SIZE=base TOKENIZER_CKPT="$ckpt" \
     </section>
   </main>
 
+  <dialog id="video" aria-labelledby="video-title">
+    <div class="viewer-head">
+      <h3 id="video-title">Paper presentation</h3>
+      <span class="fine">English captions</span>
+      <button class="round dismiss" aria-label="Close video"><svg aria-hidden="true" class="icon"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="film">
+      <video playsinline preload="metadata" width="1920" height="1080" aria-label="SP-AR paper presentation with English captions"
+        data-src="./media/video/SP-AR-Academic-EN.mp4"></video>
+      <div class="film-controls">
+        <button id="film-play" aria-label="Play" autofocus><svg aria-hidden="true" class="icon"><use href="#i-play"/></svg></button>
+        <input id="film-seek" type="range" min="0" max="270" value="0" step="0.1" aria-label="Seek">
+        <span id="film-time">0:00 / 4:30</span>
+        <button id="film-sound" aria-label="Mute"><svg aria-hidden="true" class="icon"><use href="#i-volume"/></svg></button>
+        <input id="film-volume" type="range" min="0" max="1" step=".05" value="1" aria-label="Volume">
+        <button id="film-full" aria-label="Enter fullscreen"><svg aria-hidden="true" class="icon"><use href="#i-expand"/></svg></button>
+      </div>
+    </div>
+  </dialog>
   <dialog id="decode-viewer" aria-labelledby="decode-title">
     <div class="viewer-head">
       <div>

@@ -165,6 +165,84 @@ function setupViewer() {
   };
 }
 
+function setupVideo() {
+  const modal = $("#video");
+  const player = modal.querySelector("video");
+  const film = $(".film");
+  const play = $("#film-play"), seek = $("#film-seek");
+  const sound = $("#film-sound"), volume = $("#film-volume");
+  const full = $("#film-full");
+  const stamp = t => Math.floor(t / 60) + ":" + String(Math.floor(t % 60)).padStart(2, "0");
+
+  // Keep controls below the image so paused frames still show the English captions.
+  function toggle() {
+    if (player.paused) player.play().catch(() => {
+      if (player.error) player.controls = true;
+    });
+    else player.pause();
+  }
+  play.onclick = player.onclick = toggle;
+  player.onplay = player.onpause = () => {
+    play.innerHTML = icon(player.paused ? "play" : "pause");
+    play.setAttribute("aria-label", player.paused ? "Play" : "Pause");
+  };
+  player.onloadedmetadata = () => { seek.max = player.duration; };
+  player.ontimeupdate = () => {
+    seek.value = player.currentTime;
+    seek.setAttribute("aria-valuetext", stamp(player.currentTime));
+    $("#film-time").textContent = stamp(player.currentTime) + " / " + stamp(seek.max);
+  };
+  seek.oninput = () => { player.currentTime = seek.valueAsNumber; };
+  volume.oninput = () => {
+    player.volume = volume.valueAsNumber;
+    player.muted = false;
+  };
+  sound.onclick = () => {
+    const silent = player.muted || !player.volume;
+    if (!player.volume) player.volume = 1;
+    player.muted = !silent;
+  };
+  player.onvolumechange = () => {
+    const silent = player.muted || !player.volume;
+    volume.value = player.muted ? 0 : player.volume;
+    sound.innerHTML = icon(silent ? "muted" : "volume");
+    sound.setAttribute("aria-label", silent ? "Unmute" : "Mute");
+  };
+  if (document.fullscreenEnabled) {
+    full.onclick = () => document.fullscreenElement ? document.exitFullscreen() : film.requestFullscreen();
+    document.addEventListener("fullscreenchange", () => {
+      full.setAttribute("aria-label", document.fullscreenElement ? "Exit fullscreen" : "Enter fullscreen");
+    });
+  } else if (player.webkitEnterFullscreen) {
+    full.onclick = () => player.webkitEnterFullscreen();
+  } else full.hidden = true;
+
+  function sync() {
+    if (location.hash !== "#video") {
+      modal.close();
+      return;
+    }
+    if (!player.src) player.src = player.dataset.src;
+    modal.showModal();
+  }
+
+  $("#watch-video").onclick = e => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    history.pushState({fromHero:true}, "", "#video");
+    sync();
+    toggle();
+  };
+  modal.onclose = () => {
+    player.pause();
+    if (location.hash !== "#video") return;
+    if (history.state?.fromHero) history.back();
+    else history.replaceState(null, "", location.href.split("#")[0]);
+  };
+  addEventListener("hashchange", sync);
+  sync();
+}
+
 function inspect(set, index) {
   const modal = $("#viewer");
   const img = $("#inspection-image");
@@ -275,6 +353,7 @@ function setupGallery(){
 setupNav();
 contours();
 setupViewer();
+setupVideo();
 setupHero();
 setupGallery();
 setupThroughput();

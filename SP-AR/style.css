@@ -101,9 +101,10 @@ h1{font-size:clamp(28px,2.43vw,40px);margin:25px 0 15px;letter-spacing:-.041em;l
 sup{color:var(--mint);font-size:.64em;line-height:0;margin-left:.16em}
 .affiliations{margin-top:13px;color:#a8b4c2;line-height:1.75;font-size:13px;max-width:37em;display:flex;column-gap:15px;flex-wrap:wrap}
 .affiliations sup{font-size:.73em;margin:0 .37em 0 0;color:#b0c2d4}
-.buttons{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
-.model-links{display:flex;gap:inherit}
+.buttons{display:grid;grid-template-columns:repeat(4,max-content);gap:12px 10px;margin-top:28px}
 .buttons .button{padding-inline:16px}
+#watch-video{grid-column:1/-1;justify-self:start;padding-inline:18px 22px;gap:9px}
+#watch-video span{font:500 .9em Plex,monospace;border-left:1px solid #06221950;padding-left:12px;margin-left:3px}
 .scroll-hint{position:absolute;bottom:46px;display:flex;align-items:center;gap:14px;color:#b6c3d3}
 .scroll-hint span,.sample-info button{border-radius:50%;border:1px solid #ffffff38;width:36px;height:36px;display:grid;place-items:center}
 .scroll-hint:hover,.sample-info button:hover{color:var(--mint)}
@@ -328,6 +329,26 @@ footer{justify-content:space-between;border-top:1px solid var(--line);padding:53
 footer a:hover{color:var(--mint)}
 footer .brand{color:var(--white)}
 dialog{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:0;color:var(--white);max-height:90svh;width:min(90vw,1010px);overscroll-behavior:contain}
+#video{width:min(94vw,1152px,calc((94svh - 126px) * 16 / 9));max-width:96vw;max-height:96svh;overflow:hidden}
+#video .fine{margin-left:auto}
+.film video{display:block;width:100%;height:auto;aspect-ratio:16/9;cursor:pointer;background:var(--bg)}
+.film:fullscreen{display:flex;flex-direction:column;background:var(--bg)}
+.film:fullscreen video{flex:1;min-height:0;object-fit:contain}
+.film-controls{display:flex;align-items:center;gap:8px;padding:5px 12px;border-top:1px solid var(--line);background:var(--panel)}
+.film-controls button{display:grid;place-items:center;width:42px;height:42px;flex:none}
+.film-controls button:hover,#film-play{color:var(--mint)}
+.film-controls input{min-width:0;margin:0;height:32px;cursor:pointer;accent-color:var(--mint)}
+#film-seek{flex:1}
+#film-time{font:500 13px Plex,monospace;white-space:nowrap;margin-left:8px}
+#film-volume{width:78px}
+@media(max-width:570px),(max-height:500px){
+  .film-controls{gap:2px;padding-inline:5px}
+  .film-controls button{width:38px}
+  #film-time{font-size:11px;margin-left:5px}
+  #film-volume,#video .fine{display:none}
+  #video .viewer-head{padding:6px 12px}
+  #video .viewer-head h3{font-size:18px}
+}
 dialog::backdrop{background:#02050cdb;backdrop-filter:blur(9px)}
 :is(#viewer,#decode-viewer)[open]{display:flex;flex-direction:column;overflow:hidden}
 .viewer-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex:none;padding:12px 20px;border-bottom:1px solid var(--line)}
@@ -374,8 +395,11 @@ dialog::backdrop{background:#02050cdb;backdrop-filter:blur(9px)}
   .resource-links a{padding:18px;gap:12px;font-size:16px}
   #nav-links{gap:22px}
 }
+@media(min-width:741px) and (max-width:1050px),(max-width:570px){
+  .buttons{grid-template-columns:1fr 1fr;max-width:340px}
+  #watch-video{justify-self:stretch}
+}
 @media(min-width:741px) and (max-width:1050px){
-  .buttons{max-width:340px}
   .sample-info{justify-content:flex-end}
 }
 @media(max-width:900px){
@@ -425,6 +449,7 @@ dialog::backdrop{background:#02050cdb;backdrop-filter:blur(9px)}
   .author-list{font-size:13px;line-height:1.75;column-gap:.61em}
   .affiliations{font-size:11px;margin-top:10px;column-gap:11px}
   .buttons{gap:8px;margin-top:22px}
+  #video{border-radius:14px}
   .button{font-size:13px;padding:0 16px;gap:7px;height:43px}
   .button .icon{width:16px}
   .hero-art{top:auto;bottom:0;width:100%;height:min(105vw,580px)}
@@ -504,7 +529,7 @@ dialog::backdrop{background:#02050cdb;backdrop-filter:blur(9px)}
   .dismiss{top:9px;right:9px;background:#07101ce6}
 }
 @media(max-width:405px){
-  .buttons .button{padding:0 12px;font-size:12px}
+  .buttons .button{padding:0 9px;font-size:12px}
   .author-list{font-size:12px}
   h1{font-size:5.12vw}
   #thumbnails button{height:9.8vw}
