@@ -2,7 +2,6 @@
 (() => {
   const tabs = $("#trace-subjects"), rail = $("#trace-rail"), play = $("#trace-play");
   const canvas = $("#codes"), ctx = canvas.getContext("2d");
-  const palette = ["#5ce8c1","#64baff","#b69bff","#ffba64","#ff9078"];
   const image = $("#trace-image"), caption = $("#trace-caption"), expand = $("#trace-expand");
   const prefixes = $("#prefixes");
   let subject = 0, round = -1, rounds = [], frames = [];
@@ -19,7 +18,7 @@
     const {level, end}=currentRound();
     const grid=trace.grids[level];
     const length=trace.stage_lengths[level];
-    const c=palette[level];
+    const c=levelColors[level];
     const dpr=Math.max(1,Math.min(2,devicePixelRatio*canvas.clientWidth/560));
     canvas.width=Math.round(560*dpr);
     canvas.height=Math.round(190*dpr);
@@ -32,7 +31,7 @@
       ctx.font="500 21px Plex,monospace";
       for(let i=0;i<length;i++){
         const x=(i%cols)*w,y=Math.floor(i/cols)*h;
-        ctx.fillStyle=i===end-1?c:i<end?"#0e342e":"#182331";
+        ctx.fillStyle=i===end-1?c:i<end?c+"26":"#182331";
         ctx.beginPath();
         ctx.roundRect(x+2,y+2,w-5,h-5,5);
         ctx.fill();
@@ -97,7 +96,7 @@
     const {level}=currentRound();
     showFrame();
     const final=round===rounds.length-1;
-    $(".track").style.setProperty("--stage",palette[level]);
+    $(".track").style.setProperty("--stage",levelColors[level]);
     $("#trace-status").textContent=level===0?"Global  /  Sequential":"Regional  /  Parallel";
     $("#trace-heading").textContent=level===0?"One token at a time":final?"The finest details":"One level at a time";
     $("#trace-description").textContent=level===0
@@ -137,8 +136,9 @@
   function previews() {
     // Loading these thumbnails ahead of playback also warms the main image cache.
     if (prefixes.childElementCount) return;
-    for (const {src, label, index} of frames) {
+    for (const [level, {src, label, index}] of frames.entries()) {
       const button = document.createElement("button");
+      button.style.setProperty("--stage-color", levelColors[level]);
       button.innerHTML = '<img width="256" height="256" alt="" src="'+src+'">'+label;
       button.onclick = () => {
         jump(index);
@@ -164,7 +164,7 @@
       const button=document.createElement("button");
       button.setAttribute("aria-label",level?"Regional level "+level:"Global tokens");
       button.textContent = level ? "Level " + level : "Global";
-      button.style.setProperty("--stage-color",palette[level]);
+      button.style.setProperty("--stage-color",levelColors[level]);
       const final = level === s.trace.stage_lengths.length - 1;
       const num=level===0?count:1;
       for(let n=0;n<num;n++){

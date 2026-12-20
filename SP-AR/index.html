@@ -145,10 +145,10 @@
           </div>
         </div>
         <p class="fine method-note">Each column follows one SP-AR-L-256 sample. Each row decodes the tokens available at that level. Early previews can contain artifacts.</p>
-        <details class="fold" id="joint-training">
-          <summary>How joint training shapes the tokens</summary>
-          <p>The tokenizer learns to reconstruct the image and produce codes that the generator can predict in global-to-local order. The autoregressive loss updates the encoder through the quantizer. During distribution-alignment post-training, the tokenizer stays frozen.</p>
-          <button class="research-figure" data-figure="Joint training architecture"><img src="./media/figures/framework.webp" alt="Joint training of the image tokenizer and generator" loading="lazy"><svg aria-hidden="true" class="icon "><use href="#i-expand"/></svg></button>
+        <details class="fold" id="joint-training" open>
+          <summary>From spatial pyramids to image generation</summary>
+          <p>SP-AR represents an image as a single sequence of global and regional tokens. The decoder reconstructs images from these tokens, while the autoregressive generator predicts them from coarse to fine, sampling global tokens sequentially and regional tokens in parallel.</p>
+          <button class="research-figure" data-figure="Spatial pyramid and sampling"><img src="./media/figures/pyramid.webp" alt="Spatial-pyramid tokens for global-to-local reconstruction and coarse-to-fine generation" loading="lazy"><svg aria-hidden="true" class="icon "><use href="#i-expand"/></svg></button>
         </details>
       </div>
     </section>
@@ -183,7 +183,7 @@
           </div>
         </div>
         <p class="fine">Each preview decodes the tokens sampled so far. Standard generation decodes only the final sequence.</p>
-        <details class="fold" id="diagnostics">
+        <details class="fold" id="diagnostics" open>
           <summary>Inspect intermediate decodes</summary>
           <p>Select a preview to enlarge it. Early decodes can contain artifacts.</p>
           <div id="prefixes"></div>
@@ -292,7 +292,7 @@
           <p>Model sizes and training budgets vary. The 512 model uses internal guidance with weight 2.0 without CFG and 1.6 with CFG. See the <a href="https://openreview.net/forum?id=o6IsUtKlgQ">paper</a> for the evaluation settings.</p>
         </details>
         <details class="fold"><summary>Research figures</summary>
-          <div class="papers"><button class="research-figure" data-figure="Spatial pyramid and sampling"><img src="./media/figures/pyramid.webp" loading="lazy" alt="Spatial pyramid and sampling"><span>Spatial pyramid and sampling</span><svg aria-hidden="true" class="icon "><use href="#i-expand"/></svg></button>
+          <div class="papers"><button class="research-figure" data-figure="Joint training architecture"><img src="./media/figures/framework.webp" loading="lazy" alt="Joint training of the image tokenizer and generator"><span>Joint training architecture</span><svg aria-hidden="true" class="icon "><use href="#i-expand"/></svg></button>
             <button class="research-figure" data-figure="Representation analysis"><img src="./media/figures/analysis.png" loading="lazy" alt="Representation analysis"><span>Representation analysis</span><svg aria-hidden="true" class="icon "><use href="#i-expand"/></svg></button>
             <button class="research-figure" data-figure="Sampling speed"><img src="./media/figures/speed.png" loading="lazy" alt="Sampling speed"><span>Sampling speed</span><svg aria-hidden="true" class="icon "><use href="#i-expand"/></svg></button>
             <button class="research-figure" data-figure="Progressive decoding"><img src="./media/figures/progression.webp" loading="lazy" alt="Progressive decoding"><span>Progressive decoding</span><svg aria-hidden="true" class="icon "><use href="#i-expand"/></svg></button>

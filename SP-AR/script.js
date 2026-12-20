@@ -3,6 +3,7 @@
 const $ = selector => document.querySelector(selector);
 const all = selector => [...document.querySelectorAll(selector)];
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+const levelColors = ["#a7df94", "#e996d4", "#febd9a", "#a1c8e7", "#beabff"];
 const imageURL = sample => "./media/samples/" + sample.id + ".png";
 const thumbnailURL = sample => "./media/thumbs/" + sample.id + ".webp";
 const shape = sample => sample.image_size + " × " + sample.image_size;

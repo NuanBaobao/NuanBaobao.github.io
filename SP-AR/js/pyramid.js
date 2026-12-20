@@ -4,7 +4,6 @@
   const ctx = canvas.getContext("2d");
   const buttons = all(".chapters button");
   const cycle = $("#cycle");
-  const colors = ["#5ce8c1", "#64baff", "#b69bff", "#ffb964"];
   const {grids, stage_lengths: counts} = pyramidExamples[0];
   const sizes = [190, 248, 311, 380];
   const regionalMs = 2150, tokenMs = 300;
@@ -30,7 +29,7 @@
     strip.replaceChildren();
     labels.forEach((label, i) => {
       const select = document.createElement("button");
-      select.style.setProperty("--c", colors[i]);
+      select.style.setProperty("--c", levelColors[i]);
       select.innerHTML = '<img src="'+source(sample,i)+'" alt="">'+label;
       select.onclick = () => {
         const large = $("#decode-large");
@@ -49,7 +48,7 @@
   const rows = labels.map((label, level) => {
     const row = document.createElement("div");
     row.className = "decode-row";
-    row.style.setProperty("--c", colors[level]);
+    row.style.setProperty("--c", levelColors[level]);
     const select = document.createElement("button");
     select.className = "level-select";
     select.textContent = label;
@@ -85,7 +84,7 @@
     });
     $("#phase").textContent = stage < 0 ? "Spatial pyramid" :
       stage === 0 ? (ready ? "Global complete" : "One token at a time") : "Parallel · "+labels[stage];
-    $(".timer i").style.backgroundColor = colors[stage] || colors[0];
+    $(".timer i").style.backgroundColor = levelColors[stage] || levelColors[0];
   }
 
   const ease = n => {
@@ -140,7 +139,7 @@
     ctx.setLineDash([]);
     for(let l=3;l>=0;l--){
       const {points,project}=planes[l];
-      const color=colors[l], grid=grids[l], active=stage===l;
+      const color=levelColors[l], grid=grids[l], active=stage===l;
       const n=counts[l]/(grid*grid), cols=n>=8?4:2, rows=n/cols;
       const opacity = stage<0 || active ? 1 : l<stage ? .58 : .26;
       const offset=counts.slice(0,l).reduce((sum,v)=>sum+v,0);
@@ -192,7 +191,7 @@
     let x=12;
     for(const [l,n] of counts.entries()){
       for(let k=0;k<n;k++){
-        ctx.fillStyle=k<sequence[l]?colors[l]:"#344456";
+        ctx.fillStyle=k<sequence[l]?levelColors[l]:"#344456";
         ctx.fillRect(x,663,pitch*.68,k<sequence[l]?17:11);
         x+=pitch;
       }
