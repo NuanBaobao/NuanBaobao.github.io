@@ -89,12 +89,13 @@
             <a href="https://openreview.net/profile?id=~Zihong_Zhang2" target="_blank" rel="noopener noreferrer">Zihong Zhang<sup>1</sup></a>
             <a href="https://openreview.net/profile?id=~Xinchun_Ji2" target="_blank" rel="noopener noreferrer">Xinchun Ji<sup>2</sup></a>
             <a href="https://openreview.net/profile?id=~Xun_Jiang1" target="_blank" rel="noopener noreferrer">Xun Jiang<sup>3</sup></a>
-            <a href="https://openreview.net/profile?id=~Shuhang_Gu3" target="_blank" rel="noopener noreferrer">Shuhang Gu<sup>1</sup></a>
+            <a href="https://openreview.net/profile?id=~Shuhang_Gu3" target="_blank" rel="noopener noreferrer">Shuhang Gu<sup>1*</sup></a>
           </div>
           <div class="affiliations">
             <span><sup>1</sup>University of Electronic Science and Technology of China</span>
             <span><sup>2</sup>Chinese Academy of Sciences</span>
             <span><sup>3</sup>Tongji University</span>
+            <span><sup>*</sup>Corresponding author.</span>
           </div>
           <div class="buttons">
             <a class="button primary" id="watch-video" href="#video" aria-haspopup="dialog" aria-controls="video">
@@ -230,7 +231,7 @@
           <div class="benchmark-notes">
             <h3 id="speed-title">Sampling throughput</h3>
             <p>SP-AR-B generates <em>2.72×</em> as many images per second as VAR-d30, the fastest baseline in this comparison.</p>
-            <p class="fine">ImageNet 256 × 256 on one RTX 4090, batch size 16. Each method generates 50,000 images with its published sampling settings. See <a href="https://openreview.net/forum?id=o6IsUtKlgQ">Appendix A</a>.</p>
+            <p class="fine">ImageNet 256 × 256 on one RTX 4090, batch size 16. Each method generates 50,000 images with its published sampling settings. See <a href="https://arxiv.org/pdf/2612.30465#page=17">Appendix A</a>.</p>
           </div>
           <div class="speed-chart">
             <table class="bars" aria-labelledby="speed-title">
@@ -292,7 +293,7 @@
             <tr class="featured-row"><th scope="row">SP-AR-B <small>Ours</small></th><td>98M</td><td>496</td><td>20</td><td>3.10</td><td><strong>1.71</strong></td></tr>
             </tbody></table>
           </div>
-          <p>Model sizes and training budgets vary. The 512 model uses internal guidance with weight 2.0 without CFG and 1.6 with CFG. See the <a href="https://openreview.net/forum?id=o6IsUtKlgQ">paper</a> for the evaluation settings.</p>
+          <p>Model sizes and training budgets vary. The 512 model uses internal guidance with weight 2.0 without CFG and 1.6 with CFG. See <a href="https://arxiv.org/pdf/2612.30465#page=9">Tables 2 and 3</a> and the <a href="https://github.com/CVL-UESTC/SP-AR#generation-gfid-and-is">sampling settings</a>.</p>
         </details>
         <details class="fold"><summary>Research figures</summary>
           <div class="papers"><button class="research-figure" data-figure="Joint training architecture"><img src="./media/figures/framework.webp" loading="lazy" alt="Joint training of the image tokenizer and generator"><span>Joint training architecture</span><svg aria-hidden="true" class="icon "><use href="#i-expand"/></svg></button>
