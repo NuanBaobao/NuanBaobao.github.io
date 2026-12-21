@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080b13">
+  <title>FDPT-AR · AAAI 2027 · Beyond Token-Level Cross-Entropy: Fréchet Distributional Post-Training for Autoregressive Image Generation</title>
+  <meta name="description" content="Fréchet distributional post-training for autoregressive image generation. Compare matched ImageNet samples and explore eight model configurations, code and weights.">
+  <meta property="og:title" content="FDPT-AR · Beyond Token-Level Cross-Entropy · AAAI 2027">
+  <meta property="og:description" content="Explore matched samples and results for LlamaGen, TiTok, GigaTok and VAR with the original inference settings.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="./mark.svg">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./results.css">
+  <link rel="stylesheet" href="./gallery.css">
+  <link rel="stylesheet" href="./walkthrough.css">
+  <link rel="stylesheet" href="./ablations.css">
+  <script defer src="./page.js"></script>
+  <script defer src="./walkthrough.js"></script>
+  <script defer src="./ablations.js"></script>
+  <script defer src="./comparisons.js"></script>
+  <script defer src="./results.js"></script>
+</head>
+<body>
+<svg class="symbols" width="0" height="0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="up-right" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+  <symbol id="paper" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 4h5"/></symbol>
+  <symbol id="code" viewBox="0 0 24 24"><path d="m7 6-6 6 6 6M17 6l6 6-6 6m-3-15-4 18"/></symbol>
+  <symbol id="weights" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16H3V3h13v1"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+  <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .8A11.5 11.5 0 0 0 8.36 23.2c.57.1.78-.25.78-.55v-2.13c-3.19.69-3.86-1.36-3.86-1.36-.53-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.54-.29-5.22-1.27-5.22-5.68 0-1.25.45-2.28 1.18-3.09-.11-.29-.51-1.46.12-3.04 0 0 .97-.31 3.16 1.18a10.84 10.84 0 0 1 5.75 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.12 3.04.73.81 1.18 1.84 1.18 3.09 0 4.42-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .3.21.66.79.55A11.5 11.5 0 0 0 12 .8Z"/></symbol>
+</svg>
+<a href="#main" class="skip">Skip to content</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#main"><img width="40" height="33" src="./mark.svg" alt="">FDPT-AR</a>
+    <nav aria-label="Main" id="links">
+      <a href="#method">Method</a><a href="#gallery">Gallery</a><a href="#results">Results</a><a href="#ablations">Ablations</a><a href="#resources">Resources</a><a href="#citation">BibTeX</a>
+    </nav>
+    <a class="pill repo" href="https://github.com/CVL-UESTC/FDPT-AR"><svg><use href="#github"/></svg>GitHub<svg class="out"><use href="#up-right"/></svg></a>
+    <button class="circle" id="menu" aria-label="Menu" aria-controls="links" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></svg></button>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="title">
+    <svg aria-hidden="true" id="waves" viewBox="0 0 1600 840" preserveAspectRatio="none">
+      <defs><linearGradient id="spectrum"><stop stop-color="#a694ff" stop-opacity="0"/><stop offset=".53" stop-color="#9375ff"/><stop offset="1" stop-color="#7bffdd"/></linearGradient></defs>
+      <g fill="none" stroke="url(#spectrum)"></g>
+    </svg>
+    <div class="wrap intro">
+      <div class="identity">
+        <div class="mast"><span>FDPT<em>-</em>AR</span><b>AAAI <small>2027</small></b></div>
+        <h1 id="title">Beyond Token-Level Cross-Entropy:<br>
+          <em>Fréchet Distributional Post-Training</em><br>
+          for Autoregressive Image Generation</h1>
+        <p class="pitch">We train generators to match real image distributions without adding parameters or inference steps.</p>
+        <div class="authors">
+          <a href="https://scholar.google.com/citations?user=tyYxiXoAAAAJ">Jinhua Zhang<sup>*</sup></a>
+          <a href="https://openreview.net/profile?id=~Yisong_Lin1">Yisong Lin<sup>*</sup></a>
+          <a href="https://scholar.google.com/citations?user=CsVTBJoAAAAJ">Wei Long</a>
+          <a href="https://scholar.google.com/citations?user=-kSTt40AAAAJ">Shuhang Gu<sup>†</sup></a>
+        </div>
+        <p class="affiliation">University of Electronic Science and Technology of China</p>
+        <p class="credits"><sup>*</sup> Equal contribution <span><sup>†</sup> Corresponding author</span></p>
+        <div class="actions">
+          <a class="pill primary" href="https://arxiv.org/abs/2608.00562"><svg><use href="#paper"/></svg>Paper</a>
+          <a class="pill" href="https://github.com/CVL-UESTC/FDPT-AR"><svg><use href="#code"/></svg>Code</a>
+          <a class="pill" href="https://huggingface.co/CVLUESTC/FDPT-AR"><svg><use href="#weights"/></svg>Weights</a>
+        </div>
+      </div>
+      <div class="showcase" role="group" aria-label="Featured ImageNet comparisons">
+        <button class="pair" aria-label="Enlarge matched samples" aria-haspopup="dialog">
+          <span><b>Pretrained</b><img width="256" height="256" alt="A courtyard with a curved roof" src="./media/pairs/gigatok-1-base.jpg" fetchpriority="high"></span>
+          <span><b>FDPT-AR</b><img width="256" height="256" alt="A golden stone building with arched galleries" src="./media/pairs/gigatok-1-fd.jpg" fetchpriority="high"></span>
+          <span class="zoom"><svg><use href="#expand"/></svg></span>
+        </button>
+        <div class="controls">
+          <div class="choice">
+            <select id="model" aria-label="Featured generator"><option>GigaTok-S-S</option></select>
+            <small id="example" aria-live="polite">Architecture · 256 × 256</small>
+          </div>
+          <div id="thumbs" role="group" aria-label="Choose sample"></div>
+          <div class="directions">
+            <button class="circle" data-delta="-1" aria-label="Previous pair"><svg class="back"><use href="#arrow"/></svg></button>
+            <button class="circle" data-delta="1" aria-label="Next pair"><svg><use href="#arrow"/></svg></button>
+          </div>
+        </div>
+        <p class="matched">Same class, seed and sampling policy. <a href="#gallery">Browse all 204 pairs <svg class="down"><use href="#arrow"/></svg></a></p>
+      </div>
+    </div>
+    <div class="wrap highlights">
+      <a class="context" href="#results">ImageNet 256 × 256<small>8 configurations <svg class="down"><use href="#arrow"/></svg></small></a>
+      <div><strong>↓ 41.4%</strong><small>Mean FID reduction</small></div>
+      <div><strong>↓ 52.0%</strong><small>Mean FD<sub>r6</sub> reduction</small></div>
+      <div><strong>2.42 <i>→</i> 1.43</strong><small>TiTok-B-64 FID</small></div>
+    </div>
+  </section>
+  <section class="section" id="method">
+    <div class="wrap">
+      <p class="eyebrow">Method &nbsp; / &nbsp; Training walkthrough</p>
+      <h2>From token prediction to <em>image distributions.</em></h2>
+      <p class="lead">FDPT-AR learns from the generator’s own samples. We minimize Fréchet distance in feature space while keeping the tokenizer, decoder and feature extractors frozen.</p>
+      <div id="walkthrough"></div>
+      <div class="figure-actions">
+        <button data-figure="overview" aria-haspopup="dialog"><svg><use href="#expand"/></svg>Fig. 1 · Training objectives</button>
+        <button data-figure="framework" aria-haspopup="dialog"><svg><use href="#expand"/></svg>Fig. 2 · Full framework</button>
+        <a href="#ablation-2">Why replay the model’s own predictions? <svg class="down"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="gallery">
+    <div class="wrap">
+      <p class="eyebrow">ImageNet 256 × 256 / Figs. 3 &amp; S1–S8</p>
+      <h2>204 pairs across <em>eight configurations.</em></h2>
+      <p class="lead">Each pair shares a class, random seed and sampling policy. Select an image to inspect both outputs.</p>
+      <div class="browse">
+        <div id="views" role="group" aria-label="Gallery view">
+          <button data-view="model" aria-pressed="true">By model</button>
+          <button data-view="all" aria-pressed="false">All models</button>
+          <button data-view="paper" aria-pressed="false">Figure 3</button>
+        </div>
+        <div id="subjects" role="group" aria-label="Image subject"></div>
+      </div>
+      <div id="variants" role="group" aria-label="Model configuration"></div>
+      <div id="gallery-info">
+        <div id="pair-context" role="status"></div>
+        <div id="pair-metrics"></div>
+        <div id="pair-page" hidden>
+          <button class="circle" data-delta="-1" aria-label="Previous set"><svg class="back"><use href="#arrow"/></svg></button>
+          <span id="set-number"></span>
+          <button class="circle" data-delta="1" aria-label="Next set"><svg><use href="#arrow"/></svg></button>
+        </div>
+      </div>
+      <div id="grid"></div>
+      <div class="gallery-notes">
+        <p id="gallery-note"></p>
+        <a id="manifest" class="data-download" href="./samples.csv" download="fdpt-ar-samples.csv">Image index <span>CSV</span><svg class="down"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+  <section id="results" class="section">
+    <div class="wrap">
+      <p class="eyebrow">ImageNet 256 × 256 &nbsp; / &nbsp; Table 1</p>
+      <h2>Lower FID for <em>every generator.</em></h2>
+      <p class="lead">The largest relative FID reduction is 67.1% for LlamaGen-L. TiTok-B-64 reaches the lowest FID at 1.43. Select a model to view its samples.</p>
+      <div id="benchmark"></div>
+    </div>
+  </section>
+  <section id="ablations" class="section">
+    <div class="wrap">
+      <p class="eyebrow">Ablation studies</p>
+      <h2>What makes <em>post‑training work?</em></h2>
+      <div id="studies"></div>
+      <div class="study-links">
+        <a class="data-download" href="./metrics.csv" id="metrics-csv" download="fdpt-ar-metrics.csv">Download results and ablations <span>CSV</span><svg class="down"><use href="#arrow"/></svg></a>
+        <a href="https://arxiv.org/html/2608.00562v2#S6">Read the supplementary studies <svg class="out"><use href="#up-right"/></svg></a>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="resources">
+    <div class="wrap">
+      <p class="eyebrow">Resources</p>
+      <h2>Get the <em>model weights.</em></h2>
+      <p class="lead">Choose one of the seven released generators. Each checkpoint requires the matching tokenizer or VAE. Run the commands from the project directory after <a href="https://github.com/CVL-UESTC/FDPT-AR#readme">setting up the environment</a>.</p>
+      <div class="terminal">
+        <div class="toolbar">
+          <select id="weight" aria-label="Checkpoint">
+            <option value="titok-b64">TiTok-B-64</option>
+            <option value="llamagen-b">LlamaGen-B</option>
+            <option value="titok-l32">TiTok-L-32</option>
+            <option value="gigatok-ss">GigaTok-S-S</option>
+            <option value="var-d16">VAR-d16</option>
+            <option value="var-d20">VAR-d20</option>
+            <option value="var-d24">VAR-d24</option>
+          </select>
+          <button data-copy="commands"><svg><use href="#copy"/></svg><span aria-live="polite">Copy</span></button>
+        </div>
+        <pre><code id="commands"></code></pre>
+      </div>
+      <div class="links">
+        <a href="https://github.com/CVL-UESTC/FDPT-AR">Training and evaluation <svg class="out"><use href="#up-right"/></svg></a>
+        <a href="https://huggingface.co/CVLUESTC/FDPT-AR">All checkpoints <svg class="out"><use href="#up-right"/></svg></a>
+      </div>
+      <div id="citation">
+        <div class="toolbar">
+          <h3>BibTeX</h3>
+          <button data-copy="bib"><svg><use href="#copy"/></svg><span aria-live="polite">Copy</span></button>
+        </div>
+        <pre><code id="bib">@misc{zhang2026tokenlevelcrossentropyfrechetdistributional,
+  title={Beyond Token-Level Cross-Entropy: Fr\'echet Distributional Post-Training for Autoregressive Image Generation},
+  author={Jinhua Zhang and Yisong Lin and Wei Long and Shuhang Gu},
+  year={2026},
+  eprint={2608.00562},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2608.00562}
+}</code></pre>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#main"><img width="34" height="30" src="./mark.svg" alt="">FDPT-AR</a>
+    <span>AAAI 2027 &nbsp; · &nbsp; UESTC</span>
+    <a href="#main">Back to top <svg class="up"><use href="#arrow"/></svg></a>
+  </div>
+</footer>
+<dialog id="viewer" aria-labelledby="viewer-title">
+  <div class="toolbar">
+    <h3 id="viewer-title"></h3>
+    <button class="circle" id="dismiss" aria-label="Close"><svg><use href="#close"/></svg></button>
+  </div>
+  <div id="viewer-body"></div>
+  <div class="controls">
+    <small id="count" aria-live="polite"></small>
+    <div class="directions">
+      <button class="circle" data-delta="-1" aria-label="Previous pair"><svg class="back"><use href="#arrow"/></svg></button>
+      <button class="circle" data-delta="1" aria-label="Next pair"><svg><use href="#arrow"/></svg></button>
+    </div>
+  </div>
+</dialog>
+</body>
+</html>

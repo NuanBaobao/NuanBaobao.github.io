@@ -1,0 +1,199 @@
+#walkthrough {
+  display: grid;
+  grid-template-columns: minmax(0, 35fr) minmax(0, 58fr);
+  gap: 16px 5%;
+  align-items: center;
+  margin: clamp(25px, 3vw, 46px) 0 14px;
+}
+#walkthrough .fd-steps {
+  display: grid;
+  gap: clamp(16px, 1.8vw, 28px);
+}
+#walkthrough [data-stage] {
+  text-align: left;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 8px 14px;
+  padding: 0 0 0 18px;
+  border-left: 2px solid var(--line);
+  color: var(--fg);
+}
+#walkthrough [data-stage]:is([aria-pressed=true],:hover) {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+#walkthrough .fd-number, #walkthrough .fd-time, #walkthrough .fd-title span {
+  font: 500 13px/1.35 var(--mono);
+  white-space: nowrap;
+}
+#walkthrough [data-stage] strong {
+  font: 550 clamp(22px, 1.9vw, 30px)/1.2 var(--display);
+  letter-spacing: -.045em;
+}
+#walkthrough .fd-descriptions { display: none; }
+#walkthrough .fd-copy {
+  grid-column: 1 / -1;
+  color: var(--muted);
+  font-size: clamp(14px, 1.07vw, 17px);
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+#walkthrough .fd-card {
+  --pad: clamp(16px, 2vw, 32px);
+  background:
+    radial-gradient(ellipse at 22% 50%, #4834833a, transparent 62%),
+    radial-gradient(ellipse at 93% 40%, #164b4e38, transparent 50%),
+    #0d1120;
+  border-radius: 20px;
+  border: 1px solid var(--line);
+  padding: var(--pad) 0 0;
+  overflow: hidden;
+  min-width: 0;
+}
+#walkthrough .fd-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-inline: var(--pad);
+}
+#walkthrough .fd-title h3 {
+  font-size: clamp(22px, 1.85vw, 32px);
+}
+#walkthrough .fd-title span { color: var(--mint); letter-spacing:.05em; }
+#walkthrough #fd-scene {
+  width: 96%;
+  margin: clamp(12px, 1.3vw, 22px) auto;
+  display: block;
+  font: 500 16px Inter, sans-serif;
+  letter-spacing: -.03em;
+  text-anchor: middle;
+  background-image: radial-gradient(#d5d8fd12 .9px, transparent 1px);
+  background-size: 21px 21px;
+}
+#walkthrough .fd-player {
+  padding: 10px var(--pad);
+  border-top: 1px solid var(--line);
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  background: #080b134d;
+}
+#walkthrough .fd-player button { flex: none; width: 40px; height: 40px; }
+#walkthrough [data-play] { background: var(--mint); color: var(--bg); border: none; }
+#walkthrough [data-play]:hover { background: #96f1dc; }
+#walkthrough [data-restart]:hover { color: var(--mint); }
+#walkthrough[data-playing=true] .fd-play,
+#walkthrough[data-playing=false] .fd-pause { display: none; }
+#walkthrough input {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0 12px 0 2px;
+  cursor: pointer;
+  appearance: none;
+  background:
+    linear-gradient(to right, transparent 32.8%, #0d1120 32.8% 33.8%, transparent 33.8% 66.1%, #0d1120 66.1% 67.1%, transparent 67.1%),
+    linear-gradient(to right, var(--mint) var(--elapsed), #3a425a var(--elapsed));
+  background-size: 100% 5px;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 38px;
+  accent-color: var(--mint);
+}
+#walkthrough input::-webkit-slider-thumb {
+  appearance: none;
+  background: var(--mint);
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+}
+#walkthrough input::-moz-range-thumb {
+  width: 13px;
+  height: 13px;
+  background: var(--mint);
+  border: 0;
+  border-radius: 50%;
+}
+#walkthrough .fd-time { color: var(--muted); }
+#walkthrough .fd-note {
+  grid-column: 1 / -1;
+  font-size: 14px;
+  color: var(--muted);
+}
+@media (max-width: 1100px) {
+  #walkthrough { column-gap: 3%; grid-template-columns: minmax(0, 40fr) minmax(0,60fr); }
+  #walkthrough .fd-steps { gap: 15px; }
+  #walkthrough [data-stage] { padding-left: 12px; }
+}
+@media (max-width: 960px) {
+  #walkthrough { grid-template-columns: minmax(0,1fr); gap: 16px; }
+  #walkthrough .fd-steps {
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    grid-template-rows: auto auto;
+    gap: 14px 6px;
+  }
+  #walkthrough [data-stage] {
+    display: block;
+    min-height: 44px;
+    padding: 10px 0;
+    border-top: 2px solid var(--line);
+    border-left: none;
+    text-align: center;
+  }
+  #walkthrough [data-stage] :is(.fd-number,.fd-copy) { display: none; }
+  #walkthrough [data-stage] strong {
+    font-size: clamp(17px, 4vw, 21px);
+  }
+  #walkthrough .fd-descriptions { display: grid; grid-column: 1/-1; }
+  #walkthrough .fd-descriptions p {
+    grid-area: 1 / 1;
+    font-size: clamp(14px, 2.8vw, 16px);
+    line-height: 1.6;
+  }
+}
+@media (max-width: 600px) {
+  #walkthrough { gap: 12px; }
+  #walkthrough .fd-steps { row-gap: 6px; }
+  #walkthrough .fd-card { border-radius: 14px; --pad: 13px; }
+  #walkthrough #fd-scene { width: 100%; margin-block: 10px 14px; }
+  #walkthrough .fd-title h3 { font-size: clamp(16px,4.65vw,22px); }
+  #walkthrough .fd-title span, #walkthrough .fd-time { font-size: 11px; }
+  #walkthrough .fd-player { padding-block: 7px; gap: 3px; }
+  #walkthrough .fd-player button { width: 36px; height: 36px; }
+  #walkthrough input { margin-right: 8px; }
+  #walkthrough .fd-note { font-size: 12px; }
+}
+
+#walkthrough .fd-family {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+  grid-column: 1/-1;
+  margin-bottom: 8px;
+}
+#walkthrough .fd-family [role=group] {
+  display: flex;
+  border-radius: 32px;
+  border: 1px solid var(--line);
+  padding: 3px;
+}
+#walkthrough [data-family] {
+  min-height: 38px;
+  padding: 0 18px;
+  border-radius: 30px;
+  color: var(--muted);
+  font: 570 14px/1.2 Inter, sans-serif;
+}
+#walkthrough [data-family]:hover { color: var(--fg); }
+#walkthrough [data-family][aria-pressed=true] { background: var(--mint); color: var(--bg); }
+#walkthrough .fd-family span { font: 500 13px/1.4 var(--mono); color: var(--muted); }
+#walkthrough .fd-note a { color: var(--fg); text-decoration: underline; text-underline-offset: 3px; }
+#walkthrough .fd-note a:hover { color: var(--mint); }
+@media (max-width: 720px) {
+  #walkthrough .fd-family { margin-bottom: 0; justify-content: center; }
+  #walkthrough .fd-family [role=group] { width: 100%; }
+  #walkthrough [data-family] { flex: auto; font-size: 13px; padding: 0 7px; }
+  #walkthrough .fd-family span { font-size: 12px; }
+}

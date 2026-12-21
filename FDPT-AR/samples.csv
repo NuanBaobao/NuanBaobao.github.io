@@ -1,0 +1,409 @@
+arxiv_figure,configuration,subject,figure_row,figure_column,checkpoint,file,sha256
+3,LlamaGen-B,Husky,1,1,Pretrained,media/pairs/llamagen-0-base.jpg,af77233daebb67008e9dc4e06a553ab2af5dfac1db1ba5b6debeeb65c2c969cc
+3,LlamaGen-B,Architecture,1,2,Pretrained,media/pairs/llamagen-1-base.jpg,d912c0614d8867397221a3b157626ae6121cdee20fb6cf0cd3cff998c9912968
+3,LlamaGen-B,Train,1,3,Pretrained,media/pairs/llamagen-2-base.jpg,88a5a6d3ba99a13d8bd97f3d591539a1090f71ff60ea28f21e49ebbc5a2ebb14
+3,LlamaGen-B,Husky,1,4,FDPT-AR,media/pairs/llamagen-0-fd.jpg,94c34e7ae1c2263557a161cfd321485f9a8357f494dc9e876b9adee3e8ee0b85
+3,LlamaGen-B,Architecture,1,5,FDPT-AR,media/pairs/llamagen-1-fd.jpg,f371b619b0411e2ab1ad15f37f1c41c0472005d6a8266502ab9154e918adf80f
+3,LlamaGen-B,Train,1,6,FDPT-AR,media/pairs/llamagen-2-fd.jpg,34a969cf3e106d37df2779df97cb10a130591e14221b203f95ce02ea748da3e0
+3,TiTok-L-32,Husky,2,1,Pretrained,media/pairs/titok-0-base.jpg,f2d961df64a54d58d304c5d369dbdfe1751ba126b94ee1902e33c143de257961
+3,TiTok-L-32,Architecture,2,2,Pretrained,media/pairs/titok-1-base.jpg,41f78e06102eca8f488f7291a7ad152c8ef388b9ea6b509c92750ae7325c1cda
+3,TiTok-L-32,Train,2,3,Pretrained,media/pairs/titok-2-base.jpg,0d872f248a2c53270df5d2f47f54f6f657ac3a0819d6177b9e76e7d4188b3f90
+3,TiTok-L-32,Husky,2,4,FDPT-AR,media/pairs/titok-0-fd.jpg,5e28b2ec0b25ae2b7c9dfdaa20b43450b94b5151712ab55b5783420ccdd87bad
+3,TiTok-L-32,Architecture,2,5,FDPT-AR,media/pairs/titok-1-fd.jpg,1da57d6ca993dacf0af0e5148f7e153ca4aa2f783e8c1eed307f1a531710b70f
+3,TiTok-L-32,Train,2,6,FDPT-AR,media/pairs/titok-2-fd.jpg,41584144bba642bdf0bf32ac03e16fe503953cb2e4c5a6455ecf18476811955a
+3,VAR-d24,Husky,3,1,Pretrained,media/pairs/var-0-base.jpg,a58bc45c287f7f61102febcd5c36e270e58fbf7e17832d35a9bdc31b3be6677b
+3,VAR-d24,Architecture,3,2,Pretrained,media/pairs/var-1-base.jpg,fe7d6020c430905d234a33ef48c99d7212b8e243886ed41d0dc0f85ec64c3cd4
+3,VAR-d24,Bus,3,3,Pretrained,media/pairs/var-2-base.jpg,559b4b91ff57bdcf376b4b057a6aa7f03420e2d73b1ec006d40f3417cf596572
+3,VAR-d24,Husky,3,4,FDPT-AR,media/pairs/var-0-fd.jpg,d75f8e99305245336ae1cf7fc09ae419ddde69088e5936ce269b5905f264cbc9
+3,VAR-d24,Architecture,3,5,FDPT-AR,media/pairs/var-1-fd.jpg,3ed1652ac9a1697b0cc70f9cb5a8fb08068735ea7c99858f906b44090455ccb7
+3,VAR-d24,Bus,3,6,FDPT-AR,media/pairs/var-2-fd.jpg,a831b570fc32a37d20e33b51869d6e8048005c1b074d83fe7e786ab1b5dce128
+3,GigaTok-S-S,Husky,4,1,Pretrained,media/pairs/gigatok-0-base.jpg,1fefa0ef50847b157fdc79d9d64d04ac0a93e0848b9f01af1fb4d7bd7bca3816
+3,GigaTok-S-S,Architecture,4,2,Pretrained,media/pairs/gigatok-1-base.jpg,d86ed2f04d194308fe68abc5a7ff2e1c286b4d2e967a7ab37bb77fe222b72a7e
+3,GigaTok-S-S,Train,4,3,Pretrained,media/pairs/gigatok-2-base.jpg,3a9388d2d3cb3c97aa68e9b747432bf9435399c1cd7d18b8be3cdd6481112f4d
+3,GigaTok-S-S,Husky,4,4,FDPT-AR,media/pairs/gigatok-0-fd.jpg,4874742dd249a35aeaf43862d2fe934059421b80f113ce23880fd6a749083a79
+3,GigaTok-S-S,Architecture,4,5,FDPT-AR,media/pairs/gigatok-1-fd.jpg,de39c23f2850d0f88d99fc673fadaf6017cf036688596a8a4d9dca43ac166384
+3,GigaTok-S-S,Train,4,6,FDPT-AR,media/pairs/gigatok-2-fd.jpg,cf78a34f6e879a5c8064c5fd2ae42a7b7772f02d89bf9ff9c43dc4702e9ae371
+S1,LlamaGen-B,Koala,1,1,Pretrained,media/gallery/s1/01-base.jpg,db5ce3a9a6045f50b14244e772b5c035a11e5a94f63145f7da02259c130af1f7
+S1,LlamaGen-B,Koala,1,2,Pretrained,media/gallery/s1/02-base.jpg,8cef3ce8272ab2b709dd7374e628956ac7d7e256d91d554db6011bc576b0f328
+S1,LlamaGen-B,Koala,1,3,Pretrained,media/gallery/s1/03-base.jpg,b12e117fd293370e60a1f3cf5bdc5aa20b82f28acabfc14c24e3a15deee2484f
+S1,LlamaGen-B,Koala,1,4,FDPT-AR,media/gallery/s1/01-fd.jpg,fccfbbcb060c7cee5e7bd95c4ae79c815be9b38c3fec2ada36a13771ec4957fa
+S1,LlamaGen-B,Koala,1,5,FDPT-AR,media/gallery/s1/02-fd.jpg,8417bf2d836c92cabee962715e1924cd8f35930900eea75249031b804c5f5929
+S1,LlamaGen-B,Koala,1,6,FDPT-AR,media/gallery/s1/03-fd.jpg,13136ae3f5c99aa034c490eb35a5779323513fd8e870f667df39965b47669198
+S1,LlamaGen-B,Koala,2,1,Pretrained,media/gallery/s1/04-base.jpg,d457992475c3c6abd58b14d69982097ccc64c74ab50b517d27f563010670c37c
+S1,LlamaGen-B,Koala,2,2,Pretrained,media/gallery/s1/05-base.jpg,82b7ce0b7d9921aab9d9135013549afd89ef14c41fce826e0bbce63c97a3478e
+S1,LlamaGen-B,Koala,2,3,Pretrained,media/gallery/s1/06-base.jpg,a145d5c822331665e36fdc886330330645799c26e3462125fa3a1aaee7dea9ba
+S1,LlamaGen-B,Koala,2,4,FDPT-AR,media/gallery/s1/04-fd.jpg,8f4d2bad6367ff7e6df28178306d12db0b54d58c777614cfd76ab97cc04e0ae1
+S1,LlamaGen-B,Koala,2,5,FDPT-AR,media/gallery/s1/05-fd.jpg,5aa550e7e4ac0d68faa60dee0542cd34bc1ced24dc9f97b94d26b579eca63379
+S1,LlamaGen-B,Koala,2,6,FDPT-AR,media/gallery/s1/06-fd.jpg,99440b53838fcb922ea5bfad908a4ef569947188dc2b3ab503b2cea6a04085a1
+S1,LlamaGen-B,Hot air balloon,3,1,Pretrained,media/gallery/s1/07-base.jpg,f3c52a4ec855a8cc80c1a3fabeaf2d98083e90d5f979afccd18567bc0217d49d
+S1,LlamaGen-B,Hot air balloon,3,2,Pretrained,media/gallery/s1/08-base.jpg,cf5e69bbb08fd284eaba4dd4e1f7864a2ce054f498dc7c9b6fe1a525b4139a8c
+S1,LlamaGen-B,Hot air balloon,3,3,Pretrained,media/gallery/s1/09-base.jpg,7f172066d1a00a3de635224f543045951e46058857ea6e1528ec5c180a96ef00
+S1,LlamaGen-B,Hot air balloon,3,4,FDPT-AR,media/gallery/s1/07-fd.jpg,10b6a4137e86bde12dfd38cf68280a500d87425db09d82863b9a7aa655da558c
+S1,LlamaGen-B,Hot air balloon,3,5,FDPT-AR,media/gallery/s1/08-fd.jpg,9c9b1044695946c8a295f0d3c023a9d09fc214b411a1363ccf40517b126db8e2
+S1,LlamaGen-B,Hot air balloon,3,6,FDPT-AR,media/gallery/s1/09-fd.jpg,8b71a34f86db1fbe55cd8997e304a45458f9a36ce6b397c8085983333af4c3c8
+S1,LlamaGen-B,Hot air balloon,4,1,Pretrained,media/gallery/s1/10-base.jpg,97764f6cc86da4396b7934fcac392a7ebcd5387fb9b1587edfa0c73d3edeed2f
+S1,LlamaGen-B,Hot air balloon,4,2,Pretrained,media/gallery/s1/11-base.jpg,f3f3676888914f85b5d5b4579e08b5f1cc2e78c1f1df6c67f8a2e3bf81637c8c
+S1,LlamaGen-B,Hot air balloon,4,3,Pretrained,media/gallery/s1/12-base.jpg,b54beec4db10128587e56a7433d175850d2d041871073c145f8126914feaa60e
+S1,LlamaGen-B,Hot air balloon,4,4,FDPT-AR,media/gallery/s1/10-fd.jpg,f4608d8d698dda6d82b69820032026d5c6178a8663f53cc14fe9440283beabb8
+S1,LlamaGen-B,Hot air balloon,4,5,FDPT-AR,media/gallery/s1/11-fd.jpg,5b2ed4fc2fa70ca49474cf6f4a0d8876eef6cd44129c460566cb11756f8d2584
+S1,LlamaGen-B,Hot air balloon,4,6,FDPT-AR,media/gallery/s1/12-fd.jpg,3562da90d8b107faa229058aeb8be9f1c0688e68f3c4f9724ea1c07f30b7d6f3
+S1,LlamaGen-B,Crane,5,1,Pretrained,media/gallery/s1/13-base.jpg,2a8b8ad5d0761027ba7d9f1dd229d037f81d81fc743c1e6ff97536feb4f12626
+S1,LlamaGen-B,Crane,5,2,Pretrained,media/gallery/s1/14-base.jpg,c24eec4cd923eba4e1cd3cf0e2a890ebebb192d5d291cdb775b0e0ef9bbad13c
+S1,LlamaGen-B,Crane,5,3,Pretrained,media/gallery/s1/15-base.jpg,3aa30e75465917d426f3c719cc3bfb5d5e25d110f9a0b0001824a8c6274197e3
+S1,LlamaGen-B,Crane,5,4,FDPT-AR,media/gallery/s1/13-fd.jpg,be5af2f73bfb3a5ad1ef5d202a3f21d25e1c648c9bbd66c779a2f5df07d374f8
+S1,LlamaGen-B,Crane,5,5,FDPT-AR,media/gallery/s1/14-fd.jpg,3c31c9bde2b3d8601ce120542b67bb56b222ce48c4b850ac76128ed8b5d4153d
+S1,LlamaGen-B,Crane,5,6,FDPT-AR,media/gallery/s1/15-fd.jpg,84a4f950098300e144a2353569b65f825650e4ad7935a9454a9cf94ebdb47e8e
+S1,LlamaGen-B,Crane,6,1,Pretrained,media/gallery/s1/16-base.jpg,4ec08f2618550ccf066caffed7e703f34480edcb6f6e2b24bd2c0414cf2d1eef
+S1,LlamaGen-B,Crane,6,2,Pretrained,media/gallery/s1/17-base.jpg,2fe01d17df68c2a484207750d76e907a56e7316d5c05622e853432ad8868ab78
+S1,LlamaGen-B,Crane,6,3,Pretrained,media/gallery/s1/18-base.jpg,1696702fed5d458ea6470448f0d15f5b03b3c3af49f3b506fd3e045bf20064eb
+S1,LlamaGen-B,Crane,6,4,FDPT-AR,media/gallery/s1/16-fd.jpg,94ce031a2679aaf2035f8d166c1a1df8f910646fde15228e0c2c0d1bd9343995
+S1,LlamaGen-B,Crane,6,5,FDPT-AR,media/gallery/s1/17-fd.jpg,7a41299dfe8e0b13c95db0a026988935d1066867868c77352d832083ee599bd3
+S1,LlamaGen-B,Crane,6,6,FDPT-AR,media/gallery/s1/18-fd.jpg,38076ad66340886a2dd0efe05c1adf58eed02ec1fad5f1ab0cf47fa4839e6141
+S1,LlamaGen-B,Fountain,7,1,Pretrained,media/gallery/s1/19-base.jpg,ea2f50023b7156bd35ce20278e400f5ad66012e31132331c6f0d34ce96335cfe
+S1,LlamaGen-B,Fountain,7,2,Pretrained,media/gallery/s1/20-base.jpg,6d6943b5df711a577f2cd7ff2ed8f2e75ee1e5377f1fb411780a708d24b47f9b
+S1,LlamaGen-B,Fountain,7,3,Pretrained,media/gallery/s1/21-base.jpg,ec31c6b07bac344ad44cfdb53c5484c55924da777b97a1c98d3583e9689c24f0
+S1,LlamaGen-B,Fountain,7,4,FDPT-AR,media/gallery/s1/19-fd.jpg,276c6c29ff1ef9bcb5773b7f431322eac492550a8741fb4c7fa8201577b39801
+S1,LlamaGen-B,Fountain,7,5,FDPT-AR,media/gallery/s1/20-fd.jpg,61729964d6f21a2707dcf9cbbfa934686e731ce3f4512d9055cae57243351116
+S1,LlamaGen-B,Fountain,7,6,FDPT-AR,media/gallery/s1/21-fd.jpg,0530ed2f98bebe6c9640497481c58e19685753e9aa9a7b22f701b4758ab0c5db
+S1,LlamaGen-B,Fountain,8,1,Pretrained,media/gallery/s1/22-base.jpg,aca86b63f58ecd1bd2f7d356714c9637a2bd20e76d4eeb43f44726fbe89bc975
+S1,LlamaGen-B,Fountain,8,2,Pretrained,media/gallery/s1/23-base.jpg,65e7687f11dc049a33ec9e336f23a5fb61807778fcad1d751fe0f10106f2e2bd
+S1,LlamaGen-B,Fountain,8,3,Pretrained,media/gallery/s1/24-base.jpg,51714fa155d350c1a998b58b55ea1b44e372f0f503a4069cb60ce3423faeefd8
+S1,LlamaGen-B,Fountain,8,4,FDPT-AR,media/gallery/s1/22-fd.jpg,13ee4ca8ccce851781a265d5a905c7164280df1ec179fc69b9d65cf3a9f5a283
+S1,LlamaGen-B,Fountain,8,5,FDPT-AR,media/gallery/s1/23-fd.jpg,6caf455ac7f766e9e08b4189bfbbaa5f0728b5d3879feee41c3c6f95e20c634b
+S1,LlamaGen-B,Fountain,8,6,FDPT-AR,media/gallery/s1/24-fd.jpg,fc8beb8bc5c08529c93c579ae9cfd67e544673b3681de9ff07ea8c3cccc171c7
+S2,LlamaGen-L,Koala,1,1,Pretrained,media/gallery/s2/01-base.jpg,78e122b8da19d8d799c4d128bf4d6be61cce8848df7f8e115170c9ef0a00f048
+S2,LlamaGen-L,Koala,1,2,Pretrained,media/gallery/s2/02-base.jpg,f7db06d10b988874a1b60be0d932f16744ac2f0657454f7d934de60e53f2a4a6
+S2,LlamaGen-L,Koala,1,3,Pretrained,media/gallery/s2/03-base.jpg,0bfeb13a8b13895bc3418cfd1ed2afd0d41861ad5615b2080cc4b15e05905280
+S2,LlamaGen-L,Koala,1,4,FDPT-AR,media/gallery/s2/01-fd.jpg,d847ce41f7a913b366a347c3ed1efacb993331eede78f63bbcee4ab2c8226eb7
+S2,LlamaGen-L,Koala,1,5,FDPT-AR,media/gallery/s2/02-fd.jpg,b0faa3bb6c0692257dbff236e533069ab9f627a07b73a2af43de5bb062a381b5
+S2,LlamaGen-L,Koala,1,6,FDPT-AR,media/gallery/s2/03-fd.jpg,71aec70ffdc4f8f262fa9ee209620deb6660dd0e4501e9fe1aaad1dea5f99491
+S2,LlamaGen-L,Koala,2,1,Pretrained,media/gallery/s2/04-base.jpg,9661679fbfcfa779cda587a2d0b4fc68ff1a05d8156072fd89ed1b0d6739cea9
+S2,LlamaGen-L,Koala,2,2,Pretrained,media/gallery/s2/05-base.jpg,426607fca054bae6068624e19d17190056a8ee605e8886f40f30dd7931244f3d
+S2,LlamaGen-L,Koala,2,3,Pretrained,media/gallery/s2/06-base.jpg,429ca1224fddc01575f5c9062a872b05afbe2d425934d8ada6b86cc45ead3cf3
+S2,LlamaGen-L,Koala,2,4,FDPT-AR,media/gallery/s2/04-fd.jpg,48044b619c59ef495fedc91489166c63d14a562d25c1a08d247b086b259bffa3
+S2,LlamaGen-L,Koala,2,5,FDPT-AR,media/gallery/s2/05-fd.jpg,68d949ab519f36a670c513243c83d9f792ab6aa85bb11d8aa52694e72251b663
+S2,LlamaGen-L,Koala,2,6,FDPT-AR,media/gallery/s2/06-fd.jpg,5db74e41ff41962250a3169946fed32c7f7ecbcc9ee2698bcc2e9b7fccfd899e
+S2,LlamaGen-L,Hot air balloon,3,1,Pretrained,media/gallery/s2/07-base.jpg,44dc0ef0f26e59ecb1d3abb8126e5a0265418778b53ae9da6200d50e635d00f0
+S2,LlamaGen-L,Hot air balloon,3,2,Pretrained,media/gallery/s2/08-base.jpg,986fe343785b27b67d6ed26ee6b517dc0f020bde543ec172b832da86d9173260
+S2,LlamaGen-L,Hot air balloon,3,3,Pretrained,media/gallery/s2/09-base.jpg,463e0c96dc293e8b970c72fa2370101e8fc84ba1a0e0ccbc6d35f68965bcb1f7
+S2,LlamaGen-L,Hot air balloon,3,4,FDPT-AR,media/gallery/s2/07-fd.jpg,fdba5fed693c3aa7ec6ef7b8b2a60d8fdd02d4315fb447ad422dc0d366c5b1be
+S2,LlamaGen-L,Hot air balloon,3,5,FDPT-AR,media/gallery/s2/08-fd.jpg,ed0eb65c92539b30c9f4991fcac4809288f34f8b6a7ff4271a9f0cd641f3241c
+S2,LlamaGen-L,Hot air balloon,3,6,FDPT-AR,media/gallery/s2/09-fd.jpg,975417f823d266d28a7d0b9b81772237d7e9e442e4f6bea53791659ed89c4b9f
+S2,LlamaGen-L,Hot air balloon,4,1,Pretrained,media/gallery/s2/10-base.jpg,e7df07aa24cb61c7ccb7f407d4c44a7b8825a5c0ae498c1ebe22d20f872bed31
+S2,LlamaGen-L,Hot air balloon,4,2,Pretrained,media/gallery/s2/11-base.jpg,6937db37d6c4e8e39d7a43b052e799386dd1906493b5a9484903dce825e37c60
+S2,LlamaGen-L,Hot air balloon,4,3,Pretrained,media/gallery/s2/12-base.jpg,a0d0941b73a9a29856665e7e41834b4e872a19f288edc6665daffb7205659969
+S2,LlamaGen-L,Hot air balloon,4,4,FDPT-AR,media/gallery/s2/10-fd.jpg,433ae9983ff49a8ffc2b45b81f1410160529f900beaa5493baed669250dc7679
+S2,LlamaGen-L,Hot air balloon,4,5,FDPT-AR,media/gallery/s2/11-fd.jpg,ae3be735213a1c7e1394b808b0c60486286ceaa8297ead39f1c4f28969c22417
+S2,LlamaGen-L,Hot air balloon,4,6,FDPT-AR,media/gallery/s2/12-fd.jpg,c1b5e1eb7d52fb1dac53fdb7598c5ccfb7cb0d4054dffe302d7bad857f6f8474
+S2,LlamaGen-L,Crane,5,1,Pretrained,media/gallery/s2/13-base.jpg,2dfbe95da347ca18a0bf72f7ded83799b9cd8ddbbf50997c103a7e229783c10a
+S2,LlamaGen-L,Crane,5,2,Pretrained,media/gallery/s2/14-base.jpg,a854460b08733e549ac0fdde7559925d3a1e46c344abddcb885fac19540a8b5b
+S2,LlamaGen-L,Crane,5,3,Pretrained,media/gallery/s2/15-base.jpg,6b8a3c61781fc0a119e187cc2d271807ba835abd8e5a641c18f21ce296eda478
+S2,LlamaGen-L,Crane,5,4,FDPT-AR,media/gallery/s2/13-fd.jpg,3545fa51dde97c4e6db9134ac6e82785e696efe26895ce8e203edd713260e6d2
+S2,LlamaGen-L,Crane,5,5,FDPT-AR,media/gallery/s2/14-fd.jpg,882092af70b71194c38527374e8f795c4a58657d2ee31f25b17045b8058f543d
+S2,LlamaGen-L,Crane,5,6,FDPT-AR,media/gallery/s2/15-fd.jpg,2872684be58caae5c408fcaacae441645084ad91f5e187afee65b1d4d89146a0
+S2,LlamaGen-L,Crane,6,1,Pretrained,media/gallery/s2/16-base.jpg,6485c7aae929e2978ecbd557fef054b4ebacb0dfa78f25112bb1d022522efe6b
+S2,LlamaGen-L,Crane,6,2,Pretrained,media/gallery/s2/17-base.jpg,1ccfc97cab0b2f36626375505721d91baa07ac3d4b8d2b890d80f94e1dd4c015
+S2,LlamaGen-L,Crane,6,3,Pretrained,media/gallery/s2/18-base.jpg,d85c2976e63019ad24dc7a61a3c14dd6892d01e90c13e53c12203a29ab4ff253
+S2,LlamaGen-L,Crane,6,4,FDPT-AR,media/gallery/s2/16-fd.jpg,31ba27fca8b220c1a805b3be37886622447ccb52c8b3866a307928f80cfb254c
+S2,LlamaGen-L,Crane,6,5,FDPT-AR,media/gallery/s2/17-fd.jpg,434c791a054f18d29547bae4760f905f41e1201085f3cfabd1092aa365cc9d09
+S2,LlamaGen-L,Crane,6,6,FDPT-AR,media/gallery/s2/18-fd.jpg,de5fc512271207c18410e40eb651dc98ffb84ac3e20daa92632f0b002db15baa
+S2,LlamaGen-L,Fountain,7,1,Pretrained,media/gallery/s2/19-base.jpg,45991949caf73ca4ad8551c3c21bef3d254fba58229fbc98dd8ba7661f4336e3
+S2,LlamaGen-L,Fountain,7,2,Pretrained,media/gallery/s2/20-base.jpg,41dd6ac57ff545f7524c9f1b9104f6c3ccfe912975e18135df1a58fc9e4109b1
+S2,LlamaGen-L,Fountain,7,3,Pretrained,media/gallery/s2/21-base.jpg,212a6199e200450c21e86482cbf0b0fce6f44a4d652699826a33e6a0110333b9
+S2,LlamaGen-L,Fountain,7,4,FDPT-AR,media/gallery/s2/19-fd.jpg,8b467b329418a7c57eb4ef3607585a976a4dd453dd62df401d338fa9cc2bb382
+S2,LlamaGen-L,Fountain,7,5,FDPT-AR,media/gallery/s2/20-fd.jpg,1c36afb0c321de0037e719a7e509e335e59daa5eafe5e82e608837315cefd6c8
+S2,LlamaGen-L,Fountain,7,6,FDPT-AR,media/gallery/s2/21-fd.jpg,6ad772e0690d6619c1fcf02d78e816646c1aed042f8a3df2109f43c477a47629
+S2,LlamaGen-L,Fountain,8,1,Pretrained,media/gallery/s2/22-base.jpg,3b431280fc8adfd00982e2c4d144e091459b24a64a4868241c1968ca840a10ae
+S2,LlamaGen-L,Fountain,8,2,Pretrained,media/gallery/s2/23-base.jpg,481ec3be3070ff3edc03c244879a9ac684af8f3392db2e3f3b7c365cad16e977
+S2,LlamaGen-L,Fountain,8,3,Pretrained,media/gallery/s2/24-base.jpg,d5153469a140fd100852e03e91df0a76584e0d943c82825cd22a056da802bdf5
+S2,LlamaGen-L,Fountain,8,4,FDPT-AR,media/gallery/s2/22-fd.jpg,81fe9cdacc41db84d6b11d1294a7a014567463fbeaf3af798b294fcd8ad6b563
+S2,LlamaGen-L,Fountain,8,5,FDPT-AR,media/gallery/s2/23-fd.jpg,7c5409d41e8bfe70d7aea01d54133deb07548f292cf3c86f70cfe4e24e344436
+S2,LlamaGen-L,Fountain,8,6,FDPT-AR,media/gallery/s2/24-fd.jpg,e619df2109c4631b01b33d76e6325f85da2e00af68331f4651a04fd42547b114
+S3,TiTok-L-32,Koala,1,1,Pretrained,media/gallery/s3/01-base.jpg,75520a9d2dc4aa1a43cffd74d3c1ec4bf747b2138bf7c2312fd6002ab6a65345
+S3,TiTok-L-32,Koala,1,2,Pretrained,media/gallery/s3/02-base.jpg,faf2ea35ef15898842e034d5ab7c2e268b384fb8b8cbc0187b7c9366cb5ad987
+S3,TiTok-L-32,Koala,1,3,Pretrained,media/gallery/s3/03-base.jpg,fb1de923d93c81114af40aacfa3848cf39c01383612f530d87ee09ed54735241
+S3,TiTok-L-32,Koala,1,4,FDPT-AR,media/gallery/s3/01-fd.jpg,1e7d4c70710c15a958ad1615887aff340fa8c1e5a902fbf8a8c3be3d232f7903
+S3,TiTok-L-32,Koala,1,5,FDPT-AR,media/gallery/s3/02-fd.jpg,8dd2aec822beef5e88d16d7c95a80b5b97da837bbe4587c63a3cb3a9d8734429
+S3,TiTok-L-32,Koala,1,6,FDPT-AR,media/gallery/s3/03-fd.jpg,052f4a82c9a1d2cf660e0ce6cdd2c90e48ee77653f8163b933b07eeb4866374b
+S3,TiTok-L-32,Koala,2,1,Pretrained,media/gallery/s3/04-base.jpg,39707e52a6f8ce4c094cd5bc03134e33cd6abde1ac430139caa076e73a02a511
+S3,TiTok-L-32,Koala,2,2,Pretrained,media/gallery/s3/05-base.jpg,2409b592a4afc89d6984095c493ea4357d7fa01ed0f3af7bdf59831cd3b40241
+S3,TiTok-L-32,Koala,2,3,Pretrained,media/gallery/s3/06-base.jpg,06b8b333219dbac61f9a3a57031e6ad53e0594a556d0afba2c2d8716ffd60e25
+S3,TiTok-L-32,Koala,2,4,FDPT-AR,media/gallery/s3/04-fd.jpg,59fc1a81fc52e9ba440a02d6c9a9c1e9ed664ec5085845bbaa8033bc3909adf6
+S3,TiTok-L-32,Koala,2,5,FDPT-AR,media/gallery/s3/05-fd.jpg,58fda989c3c0d459681261ab7b8d2e2ad6a153f5877d31189549b24aea9843e3
+S3,TiTok-L-32,Koala,2,6,FDPT-AR,media/gallery/s3/06-fd.jpg,86645cb7a560f01b05b191cae538fbfb24e8fe96cea8b7137e15b07f05f468f9
+S3,TiTok-L-32,Hot air balloon,3,1,Pretrained,media/gallery/s3/07-base.jpg,1a09b180434517a44d07e41b549188238ff0f7ce124c5b0f6bfdb18344f0348e
+S3,TiTok-L-32,Hot air balloon,3,2,Pretrained,media/gallery/s3/08-base.jpg,31415988f630f83dd387e4e79cacf2a2fdcd284eca9fe1c36b0ab81a2b84d647
+S3,TiTok-L-32,Hot air balloon,3,3,Pretrained,media/gallery/s3/09-base.jpg,333adc49714bb26a56884cb83d6c6c1875654b55f016f31492fdd4f1ec41aaa1
+S3,TiTok-L-32,Hot air balloon,3,4,FDPT-AR,media/gallery/s3/07-fd.jpg,69c3e62d2972e7a26a36c2b5631b97f0bb334eb13567492c635a38245c46dafd
+S3,TiTok-L-32,Hot air balloon,3,5,FDPT-AR,media/gallery/s3/08-fd.jpg,33a2d949f6cc5da698cc8563bbe67dcb158d72a7c1223cffba3b3154fe4753d2
+S3,TiTok-L-32,Hot air balloon,3,6,FDPT-AR,media/gallery/s3/09-fd.jpg,c20f2e844d504b1787865ff26dc81837ddaa42e4d01269f1428c04a3bb709b04
+S3,TiTok-L-32,Hot air balloon,4,1,Pretrained,media/gallery/s3/10-base.jpg,16d5d548644e062c82806708ea291e468c9e246f50a9cca6808f9544ea541029
+S3,TiTok-L-32,Hot air balloon,4,2,Pretrained,media/gallery/s3/11-base.jpg,e08eb03a5067c6a17566003b455e2db0be4702f6c5969e71cdcd4e3cbf3af98b
+S3,TiTok-L-32,Hot air balloon,4,3,Pretrained,media/gallery/s3/12-base.jpg,8a2111608ff1443404e9eb93f8668b6f38ae60561ac7227cc28137e845784284
+S3,TiTok-L-32,Hot air balloon,4,4,FDPT-AR,media/gallery/s3/10-fd.jpg,2a5b47bc1f39b704c076f4f8108552f5f5f9c8e279604414ec7e3ff02aa28aca
+S3,TiTok-L-32,Hot air balloon,4,5,FDPT-AR,media/gallery/s3/11-fd.jpg,b58a1c763792cd56556f51a1adf97e7bcd6a842b5c76e389f3eae283e5297bf3
+S3,TiTok-L-32,Hot air balloon,4,6,FDPT-AR,media/gallery/s3/12-fd.jpg,856f7e274d18ab4a0931db6ba4d90295c074fa473a1af0e6e50fa4e41c513603
+S3,TiTok-L-32,Crane,5,1,Pretrained,media/gallery/s3/13-base.jpg,eaa67f2b2b7cbff61197ca9855d09dd38f048b5d89af63c817a986925e113de0
+S3,TiTok-L-32,Crane,5,2,Pretrained,media/gallery/s3/14-base.jpg,851f3909f06cb2c10e3427c2accec592353e8781c2cd755bdde2b809dd2c96e9
+S3,TiTok-L-32,Crane,5,3,Pretrained,media/gallery/s3/15-base.jpg,6f8b3656504c3f12505f2f699b0c57d5115d47f1528bcc6ea308f23181e71879
+S3,TiTok-L-32,Crane,5,4,FDPT-AR,media/gallery/s3/13-fd.jpg,b70f389af3bb5de8c2adab8eca11f25cad36aaa0c631da7621dc6e0318a9fc2a
+S3,TiTok-L-32,Crane,5,5,FDPT-AR,media/gallery/s3/14-fd.jpg,b1b9517c4f6b09eebacdc3aeca7f45f5fda3a67d0fbde9db8dd606cae8136643
+S3,TiTok-L-32,Crane,5,6,FDPT-AR,media/gallery/s3/15-fd.jpg,e5af53abbc02f51cb59d9f72f33af59f4b151049d838fa2b2fec2f6a566766be
+S3,TiTok-L-32,Crane,6,1,Pretrained,media/gallery/s3/16-base.jpg,177011c0a9bbd1672f3bb216783f8384376392eae3e5f5edb761ee2c0dac7e4f
+S3,TiTok-L-32,Crane,6,2,Pretrained,media/gallery/s3/17-base.jpg,982eee6417375146fce8f9b65253617ef2c24d4c0f1c6a2a481551d9cc438677
+S3,TiTok-L-32,Crane,6,3,Pretrained,media/gallery/s3/18-base.jpg,21af1ceaba7b4b57c89d2094ef082c688aeb03be9d77d7027ffe678750f66b01
+S3,TiTok-L-32,Crane,6,4,FDPT-AR,media/gallery/s3/16-fd.jpg,75d46d00c6fe354cde2d97b83d707c80ae7e6420d24985c24d8debca2f9d2284
+S3,TiTok-L-32,Crane,6,5,FDPT-AR,media/gallery/s3/17-fd.jpg,1148349e0ad4bd4d0d5d6d130fbc7524d279da582f6e0f76c27f5f88e254e33b
+S3,TiTok-L-32,Crane,6,6,FDPT-AR,media/gallery/s3/18-fd.jpg,261077baaa78f202f51bff6d7a5c79762a9636b50428dc44179d00f7cc027f4d
+S3,TiTok-L-32,Fountain,7,1,Pretrained,media/gallery/s3/19-base.jpg,33a8e99fed3519f507ddf8c507ed7f50ca53215f162d025d023a61b1bb7e7c28
+S3,TiTok-L-32,Fountain,7,2,Pretrained,media/gallery/s3/20-base.jpg,2dc411fab88ef4a8dc454feccf3058e60e6f6fdc0bea826a4bbae73afc6d3d59
+S3,TiTok-L-32,Fountain,7,3,Pretrained,media/gallery/s3/21-base.jpg,d3037387920df208fcf426d14e871a5ef3363d996445234b73087d3b63288b5b
+S3,TiTok-L-32,Fountain,7,4,FDPT-AR,media/gallery/s3/19-fd.jpg,edb1b13edbae6a997595e5f6c88798fb5cb22aa1be08790bcbff50ec21360fd0
+S3,TiTok-L-32,Fountain,7,5,FDPT-AR,media/gallery/s3/20-fd.jpg,acb3cb7ff7709db24ae0a4a7bdd8ecf67f899d090e9e145358fb100bd5486fa1
+S3,TiTok-L-32,Fountain,7,6,FDPT-AR,media/gallery/s3/21-fd.jpg,7026d70f75f6bf2375bd08295abf1e5238d07a7d6b27159f260ed8688dd49017
+S3,TiTok-L-32,Fountain,8,1,Pretrained,media/gallery/s3/22-base.jpg,ae8e7ff774a793b9f121a9f1d858996cb41b7edd52c41b75be34f02f20cf2f3a
+S3,TiTok-L-32,Fountain,8,2,Pretrained,media/gallery/s3/23-base.jpg,f7daaea1dc213b75a77c17b13f3f9af798668459a3df83a06e7a81da60b69548
+S3,TiTok-L-32,Fountain,8,3,Pretrained,media/gallery/s3/24-base.jpg,c75a5ba0cf4b28617331355aaa47d0c9e478f88d7ab7692d8a18b2f23888a919
+S3,TiTok-L-32,Fountain,8,4,FDPT-AR,media/gallery/s3/22-fd.jpg,c6abf58505fc091c20bf9a24957d45d454f826c1520493a975b4688d31d664f3
+S3,TiTok-L-32,Fountain,8,5,FDPT-AR,media/gallery/s3/23-fd.jpg,d2481030512d7df60811a9df07551e7f6e8c607e1905a853760ddb136e278bd7
+S3,TiTok-L-32,Fountain,8,6,FDPT-AR,media/gallery/s3/24-fd.jpg,499fca5d4b909c90134d355ef8382fdc39f9fd695493f026b52191d34e02c118
+S4,TiTok-B-64,Koala,1,1,Pretrained,media/gallery/s4/01-base.jpg,f2e3f336580e3c3354169e0fafe035a098f7e0b602c045263171a97f36a92dc8
+S4,TiTok-B-64,Koala,1,2,Pretrained,media/gallery/s4/02-base.jpg,a876e1ee4cd0a6d5bae1a8b64735a2e4e483cdd225255c7242d899fedb0df9a1
+S4,TiTok-B-64,Koala,1,3,Pretrained,media/gallery/s4/03-base.jpg,209751c1cd03a236f298da200c16e1d55473cb8c7cf5512c95c88c47e46fd3bc
+S4,TiTok-B-64,Koala,1,4,FDPT-AR,media/gallery/s4/01-fd.jpg,64e68a3456707e81fbb735c72f361fddd6f487858812a97a6a6c2bebfc257497
+S4,TiTok-B-64,Koala,1,5,FDPT-AR,media/gallery/s4/02-fd.jpg,d0fbc8bd21c31a816d80abe8aabfa56c3e74ac16cfd84b60ac114d885a12eb82
+S4,TiTok-B-64,Koala,1,6,FDPT-AR,media/gallery/s4/03-fd.jpg,68e477e9f9aba42710335ee5d615291f8eda6d4f1a41738f1b9e7f88f4434fb8
+S4,TiTok-B-64,Koala,2,1,Pretrained,media/gallery/s4/04-base.jpg,83cbcdce6b0453372afd4082174060cbb1c808ac3df582dd4fbbfc7a60b800b7
+S4,TiTok-B-64,Koala,2,2,Pretrained,media/gallery/s4/05-base.jpg,bc719cd4e25c7c3d62ed02af179b88277743a0fcd20bd0107d7bc6e304c64b4f
+S4,TiTok-B-64,Koala,2,3,Pretrained,media/gallery/s4/06-base.jpg,69323032f09f6db881eb8958dc28dddd0d6c2351bf9b9fc26f2ba0e782946330
+S4,TiTok-B-64,Koala,2,4,FDPT-AR,media/gallery/s4/04-fd.jpg,2974fb470006f6d493242fb2ca1ca8e33cf6da78de8a19155aea2c34dd7b2538
+S4,TiTok-B-64,Koala,2,5,FDPT-AR,media/gallery/s4/05-fd.jpg,c24ee7c2fd44e32aaac2bd96c25828345129998151e1be0baec6d0d149657d36
+S4,TiTok-B-64,Koala,2,6,FDPT-AR,media/gallery/s4/06-fd.jpg,5af886852d25f5eba59bc4bd8656b0e75e07659aec57bcb260aa537b2adbfa7e
+S4,TiTok-B-64,Hot air balloon,3,1,Pretrained,media/gallery/s4/07-base.jpg,6a47f0980458614b2855a6790a3b702f081eed8e69c79335e87ba5cbb7dc8b53
+S4,TiTok-B-64,Hot air balloon,3,2,Pretrained,media/gallery/s4/08-base.jpg,b9de3528db86ec7e83c7ef420d51cbc3887fce5139300e343a34cd12338a08b0
+S4,TiTok-B-64,Hot air balloon,3,3,Pretrained,media/gallery/s4/09-base.jpg,0688edeba889fca91dec9268bf6ff4b2eb09f7c4d23a1f3abaf929d60b371fe5
+S4,TiTok-B-64,Hot air balloon,3,4,FDPT-AR,media/gallery/s4/07-fd.jpg,7a1ae1a1dae70498ffcc8229916b17dba4fd73c10fa3a1effc9985f0f6349424
+S4,TiTok-B-64,Hot air balloon,3,5,FDPT-AR,media/gallery/s4/08-fd.jpg,e28d7334083dd2d80fcbb994b3fed5a4ce3e54671226aa88959f0b299c5e4489
+S4,TiTok-B-64,Hot air balloon,3,6,FDPT-AR,media/gallery/s4/09-fd.jpg,80f90b87d7945dd16adeaa6f588605c4be662a5c5250d051e3a05bb949e7052c
+S4,TiTok-B-64,Hot air balloon,4,1,Pretrained,media/gallery/s4/10-base.jpg,07f3ce24ebe4fbb6c88efbf4ef23aec7936611ec6d2e982bb8e0624346dd9a36
+S4,TiTok-B-64,Hot air balloon,4,2,Pretrained,media/gallery/s4/11-base.jpg,3da5412dcdebd2da61fa3445cb19153651f6e7c488061d83b7ae55dddd931984
+S4,TiTok-B-64,Hot air balloon,4,3,Pretrained,media/gallery/s4/12-base.jpg,bd3025a11cda93707de708bca18e1cdd45be84e11c06c5077b2dd8188ef7e161
+S4,TiTok-B-64,Hot air balloon,4,4,FDPT-AR,media/gallery/s4/10-fd.jpg,c54645d2fd847806b1c459e281207cf1b9a2de0e4a854b7c694b216c5aeda0c7
+S4,TiTok-B-64,Hot air balloon,4,5,FDPT-AR,media/gallery/s4/11-fd.jpg,91cd4a6083a69e4cdbbe1721cc88141d323118d8a9005870bba7fb2a03fead0b
+S4,TiTok-B-64,Hot air balloon,4,6,FDPT-AR,media/gallery/s4/12-fd.jpg,93b78b13231002e4f161c2957eca5ed743ae7b0379091e409e5c998cbb5c5d0d
+S4,TiTok-B-64,Crane,5,1,Pretrained,media/gallery/s4/13-base.jpg,b308ec786509caeff914167130198dd3021e4321c5299676d67e0b6a327bb52e
+S4,TiTok-B-64,Crane,5,2,Pretrained,media/gallery/s4/14-base.jpg,4e5ab7e0e12aaa57d29619cb9fff4f912d7e6b0e859d249a80772f2c86b97b6e
+S4,TiTok-B-64,Crane,5,3,Pretrained,media/gallery/s4/15-base.jpg,317471e394c54386725ee42f805fbf90a99155163a37c07b751a2f0fe2fd5349
+S4,TiTok-B-64,Crane,5,4,FDPT-AR,media/gallery/s4/13-fd.jpg,a1c8bf5e14fbbc3e25f4a33851e3dac2c3f85470d5946267aa83c07a11070ac7
+S4,TiTok-B-64,Crane,5,5,FDPT-AR,media/gallery/s4/14-fd.jpg,19f3951c8ce38b20ce2d84ef33be88364120c1e28aba426f7b39f42675f6e9cd
+S4,TiTok-B-64,Crane,5,6,FDPT-AR,media/gallery/s4/15-fd.jpg,8d32ef50c59c5a2ec07caac3dbcd8931a6c73e593a3de17f9e3ed8db87ec305a
+S4,TiTok-B-64,Crane,6,1,Pretrained,media/gallery/s4/16-base.jpg,a1c1962714738c079850c56705db34bce484e9ea5c32d6783094a91640e6c0bc
+S4,TiTok-B-64,Crane,6,2,Pretrained,media/gallery/s4/17-base.jpg,cc3ca70c114d1db316cf9c08a373e293070773486ebfabf808168079e1cd9d44
+S4,TiTok-B-64,Crane,6,3,Pretrained,media/gallery/s4/18-base.jpg,195f4d9a46d34913a5eccc40be880a889a0062039a213dd1e2409e7f10f0d8a7
+S4,TiTok-B-64,Crane,6,4,FDPT-AR,media/gallery/s4/16-fd.jpg,c0e357f10a01ffe47ad809fd9943be2fcf2e8ed67a34cd893230684f28dafb4b
+S4,TiTok-B-64,Crane,6,5,FDPT-AR,media/gallery/s4/17-fd.jpg,61511adb7469507d6fbe86b73fc9bc8fa14a2f6004331999390c48a3ae322393
+S4,TiTok-B-64,Crane,6,6,FDPT-AR,media/gallery/s4/18-fd.jpg,cf7ffc520d4a262e7fca23a2e36dbcc71d531ea970943892bffcc02b87078db8
+S4,TiTok-B-64,Fountain,7,1,Pretrained,media/gallery/s4/19-base.jpg,a4882cf05e938c48107f4d9ac6442a15961a0218b55691a58e5c4bbfd1c6c00e
+S4,TiTok-B-64,Fountain,7,2,Pretrained,media/gallery/s4/20-base.jpg,532f4360cc5430b3dd46449426f834c03c1ec036b52be2e836752f1524bddde7
+S4,TiTok-B-64,Fountain,7,3,Pretrained,media/gallery/s4/21-base.jpg,fe5adbec1b87a4d9e82e2dc443d67c243af7104105b1902dba5b8a343125b7c8
+S4,TiTok-B-64,Fountain,7,4,FDPT-AR,media/gallery/s4/19-fd.jpg,f2e2dfa3f46435f148923d5b2b7ae2c571571bae1fe24e91047d64c8891b3d30
+S4,TiTok-B-64,Fountain,7,5,FDPT-AR,media/gallery/s4/20-fd.jpg,4ca01dd49867f82b84de5afbd53f59ff6751584cb088f7526e3643860ace2c6d
+S4,TiTok-B-64,Fountain,7,6,FDPT-AR,media/gallery/s4/21-fd.jpg,36d39ebee51ca456bab0353a5666ca2b52ec89c77776b2b454db2f6f1f717719
+S4,TiTok-B-64,Fountain,8,1,Pretrained,media/gallery/s4/22-base.jpg,62e9e9c5890438a5f1ecd0bf87c19e28f309737bb99027baff845a559fa4de46
+S4,TiTok-B-64,Fountain,8,2,Pretrained,media/gallery/s4/23-base.jpg,e76300f52c440d6756f5ca4d7bc75cb6e067fee5b230ac8eb7a17958a7f15325
+S4,TiTok-B-64,Fountain,8,3,Pretrained,media/gallery/s4/24-base.jpg,2bc0fc6b7fe6973fb5628c759da5f4e7a541e5137e3c12f6baf67961a806fa0a
+S4,TiTok-B-64,Fountain,8,4,FDPT-AR,media/gallery/s4/22-fd.jpg,8efd013d10f25004643fcdc6eb9f2873740c87d315ae547152b7ddcf0f947aeb
+S4,TiTok-B-64,Fountain,8,5,FDPT-AR,media/gallery/s4/23-fd.jpg,68e4083e8bfeffd92a760ea2b4e0097ffbaed7444e9bc49ccf8dac54c1cf832f
+S4,TiTok-B-64,Fountain,8,6,FDPT-AR,media/gallery/s4/24-fd.jpg,fdb70ccc3898f3cc11ec2fbaa4ad378970c7ee1878df99fb359fe93203bca631
+S5,GigaTok-S-S,Koala,1,1,Pretrained,media/gallery/s5/01-base.jpg,937fce9fd1a0d75e0bf82a1b1597228328dff3e0161450b27ffe8abb3c23f0a3
+S5,GigaTok-S-S,Koala,1,2,Pretrained,media/gallery/s5/02-base.jpg,a0e353a9079fde9ca85449420a3546e9c2e5a6a6870e8ea63e9abd75ae2848d0
+S5,GigaTok-S-S,Koala,1,3,Pretrained,media/gallery/s5/03-base.jpg,eae8189c3844b27cc7504b4b5c07af0414850351b45344899ca499d4902cc30e
+S5,GigaTok-S-S,Koala,1,4,FDPT-AR,media/gallery/s5/01-fd.jpg,f57f926a0a9c4a2e12278d8ea03d90ae7cd1caedbe2532c05f5f15f3cb3a67d5
+S5,GigaTok-S-S,Koala,1,5,FDPT-AR,media/gallery/s5/02-fd.jpg,23dc5a26602678025df368cef0843dfb8e12b69a08a63a6f33e16e47bccdc74b
+S5,GigaTok-S-S,Koala,1,6,FDPT-AR,media/gallery/s5/03-fd.jpg,6c32e7c3418d5695136dcd4b6415a058f39184852b8870f65f3463d5c618e7a0
+S5,GigaTok-S-S,Koala,2,1,Pretrained,media/gallery/s5/04-base.jpg,c18f1e3e2c7a9d6a551200410fc7d361907f63befce2fc048a48c19f97d59e25
+S5,GigaTok-S-S,Koala,2,2,Pretrained,media/gallery/s5/05-base.jpg,effc5dc94580103d5b969dd8d07e2a37ab13dcb459285e73ef72e0813a813e85
+S5,GigaTok-S-S,Koala,2,3,Pretrained,media/gallery/s5/06-base.jpg,fb25d8214f0e3df7dc5593294ad88ec12d6e8410670269bf0cc1397d3131161b
+S5,GigaTok-S-S,Koala,2,4,FDPT-AR,media/gallery/s5/04-fd.jpg,11bde41447e06feb8db0a4ecc16e2601cd93ce65e7f451f523795eac8f1b79e4
+S5,GigaTok-S-S,Koala,2,5,FDPT-AR,media/gallery/s5/05-fd.jpg,77097e7425a729a3e587dd72682a17101ef56ffdc6f239e9202c56aeaf407193
+S5,GigaTok-S-S,Koala,2,6,FDPT-AR,media/gallery/s5/06-fd.jpg,11a1c4d11c0c5d625c3deb8af1afe4672b55fa31796fcff229023aad90fb9c7d
+S5,GigaTok-S-S,Hot air balloon,3,1,Pretrained,media/gallery/s5/07-base.jpg,fe244903f379d62aee1fc8a1eb4c9c0497fc1a33a6658279b66a79b3e834be61
+S5,GigaTok-S-S,Hot air balloon,3,2,Pretrained,media/gallery/s5/08-base.jpg,15229df2104b8df86722dd46305250966c7c85d17400537151b771cc1e274122
+S5,GigaTok-S-S,Hot air balloon,3,3,Pretrained,media/gallery/s5/09-base.jpg,40ef9f4ed5b01a5a73106fda648598ec80af5190c92302280f7a1ace2de7cdbd
+S5,GigaTok-S-S,Hot air balloon,3,4,FDPT-AR,media/gallery/s5/07-fd.jpg,a9a8bda870e2168b134ade6911947eabfcb99f24a8a73a031587e7d2ab8fb6b2
+S5,GigaTok-S-S,Hot air balloon,3,5,FDPT-AR,media/gallery/s5/08-fd.jpg,29d8fa8c70e0564c1a0bd28a70a493ae567da68da4ed06dcccd6b711eb76b788
+S5,GigaTok-S-S,Hot air balloon,3,6,FDPT-AR,media/gallery/s5/09-fd.jpg,854fd6c8b304546ed2c21ea2c6ecbb807c0888828e60074527f859f072a5219d
+S5,GigaTok-S-S,Hot air balloon,4,1,Pretrained,media/gallery/s5/10-base.jpg,df2d26b40b760a1fa9cc86c6d600a887bdf406c10875d5e0936e2e5861a37d05
+S5,GigaTok-S-S,Hot air balloon,4,2,Pretrained,media/gallery/s5/11-base.jpg,758c51122d8051600637e749d7b72ef2db2d800269c8ec3ef27542158c2a0171
+S5,GigaTok-S-S,Hot air balloon,4,3,Pretrained,media/gallery/s5/12-base.jpg,580c661f198c1300e24b8ca0513651f0230a9bf32e47882070cc88a5a832f98e
+S5,GigaTok-S-S,Hot air balloon,4,4,FDPT-AR,media/gallery/s5/10-fd.jpg,7b7fc2d87ae8d4295e0afdfef64bab7546afbb5b1957b90d2320507d30961095
+S5,GigaTok-S-S,Hot air balloon,4,5,FDPT-AR,media/gallery/s5/11-fd.jpg,59913ab614b28b492ebf634335093606cf10b2103cecb7adaa2a9ee125c205f2
+S5,GigaTok-S-S,Hot air balloon,4,6,FDPT-AR,media/gallery/s5/12-fd.jpg,936b7fac8ad51cb7d83f3fe4257e4b0cc6135c09443f2109eedb0f3d2ddeaa70
+S5,GigaTok-S-S,Crane,5,1,Pretrained,media/gallery/s5/13-base.jpg,3c74d94cd786173d48b8ed00df5af6db35f10bb5c6310f1269815ef8478713dd
+S5,GigaTok-S-S,Crane,5,2,Pretrained,media/gallery/s5/14-base.jpg,4bbf51b54f3be5eaae479dc36a8d28b575b91e6b41851e790a783b93eac5a7ac
+S5,GigaTok-S-S,Crane,5,3,Pretrained,media/gallery/s5/15-base.jpg,7b94b1d059782c05d7b5634d143b46e4d08257ab3a8d3dbd363256cec0098d99
+S5,GigaTok-S-S,Crane,5,4,FDPT-AR,media/gallery/s5/13-fd.jpg,fd4dc15c533afea1134f7043783f0d9b6fc591d3e1c2951c53a6bc9c3a577c06
+S5,GigaTok-S-S,Crane,5,5,FDPT-AR,media/gallery/s5/14-fd.jpg,3e0f59c74f73621ff05f1d597dd35f39e05434a4f6c3634912e2a8a56bb39e3e
+S5,GigaTok-S-S,Crane,5,6,FDPT-AR,media/gallery/s5/15-fd.jpg,3cab7e5162af80f0e65e045590b255185c05f762f276d748992afd93de423641
+S5,GigaTok-S-S,Crane,6,1,Pretrained,media/gallery/s5/16-base.jpg,0339af21d9ecf2fd9420727c02d0242acc88471aec7c7130225c8bad44a4b420
+S5,GigaTok-S-S,Crane,6,2,Pretrained,media/gallery/s5/17-base.jpg,36a4e8bd9d159fa7ad34a8fa630776cabc0b0a85b16860aa764fef90984cdc0d
+S5,GigaTok-S-S,Crane,6,3,Pretrained,media/gallery/s5/18-base.jpg,afcd7e72b90d711e0345e1bab91cd77c5c2cfa47f4c1e592067c0a56d203f9d3
+S5,GigaTok-S-S,Crane,6,4,FDPT-AR,media/gallery/s5/16-fd.jpg,1abc31c2366cda8857030ab24a2230c3e5a5380e0c3ba21284dec0df90529a6d
+S5,GigaTok-S-S,Crane,6,5,FDPT-AR,media/gallery/s5/17-fd.jpg,4ef7030224b621b373ed7e6ae01d0979f1fc96c6b2feb9ca71d1b3d2582fc52f
+S5,GigaTok-S-S,Crane,6,6,FDPT-AR,media/gallery/s5/18-fd.jpg,c941eb0b6ff4af264a19235320ecb0f4cfa6305510c72dc57babcb6d11152fc9
+S5,GigaTok-S-S,Fountain,7,1,Pretrained,media/gallery/s5/19-base.jpg,a36634a517347866fa85e0ea1f4d4808793524af7c1c331a5990b1cedad680b1
+S5,GigaTok-S-S,Fountain,7,2,Pretrained,media/gallery/s5/20-base.jpg,f5d6bb7b88f25172090052ccbb7617577cb625bd3fc07fef1848c34e96443571
+S5,GigaTok-S-S,Fountain,7,3,Pretrained,media/gallery/s5/21-base.jpg,fcde5be8ddad003344627d97b1072456fb5b8e72dde124959eee6943ac8101b3
+S5,GigaTok-S-S,Fountain,7,4,FDPT-AR,media/gallery/s5/19-fd.jpg,d9a8f1bfdffe92ab168774f378f28f5f4c10fa6006a789fe05e659881b462cc3
+S5,GigaTok-S-S,Fountain,7,5,FDPT-AR,media/gallery/s5/20-fd.jpg,50843067058b1332934c3d2a9d953af2618b687d034d05bc4abe110b190be4c7
+S5,GigaTok-S-S,Fountain,7,6,FDPT-AR,media/gallery/s5/21-fd.jpg,99a40f81d3d3bc2adba26ba50172314c9eece9eb6e35df57c3c01a893d20eb66
+S5,GigaTok-S-S,Fountain,8,1,Pretrained,media/gallery/s5/22-base.jpg,a6606382c6c6a7a048047d608862f94f716e609ebedf3c1010114e11cd2e85d1
+S5,GigaTok-S-S,Fountain,8,2,Pretrained,media/gallery/s5/23-base.jpg,257e31b2f1305b8eb0325aa700b8c070ade37e77e79c07e566c11a7c62704dd1
+S5,GigaTok-S-S,Fountain,8,3,Pretrained,media/gallery/s5/24-base.jpg,6b21f98f961701da094b1981daae08393b1090c3fe5970037f605f460f420d46
+S5,GigaTok-S-S,Fountain,8,4,FDPT-AR,media/gallery/s5/22-fd.jpg,541201ade5636457b552bfdcac49da9e2bb31761037ee883864672a4b1bbd7a7
+S5,GigaTok-S-S,Fountain,8,5,FDPT-AR,media/gallery/s5/23-fd.jpg,dcbd78f02bd3e094d844d0780e6daa15d6dae5faf45eff98c44d3fd445cd706e
+S5,GigaTok-S-S,Fountain,8,6,FDPT-AR,media/gallery/s5/24-fd.jpg,8cb2effb9282fd591ef58a3c5161cff8dac0609ce3d539b09910c18988278459
+S6,VAR-d16,Koala,1,1,Pretrained,media/gallery/s6/01-base.jpg,b5b738d077f52e60c35133b4353ca05ca01187fce861a861ee6ae3c8c3d6f889
+S6,VAR-d16,Koala,1,2,Pretrained,media/gallery/s6/02-base.jpg,76d22cb059f4a94bef929d82887e2f833b73f743fea5980648c8cb1c4484c5ae
+S6,VAR-d16,Koala,1,3,Pretrained,media/gallery/s6/03-base.jpg,a6256fb35d1ca00b0abff609ef2a43b5351cdb967b3c9c25089456ee3d03571d
+S6,VAR-d16,Koala,1,4,FDPT-AR,media/gallery/s6/01-fd.jpg,23ed624b85de7638629fabf3d4488aef61461fcddafddf36323589e7d85e8f3c
+S6,VAR-d16,Koala,1,5,FDPT-AR,media/gallery/s6/02-fd.jpg,029e5030ea6ccd772b069c728b7f431170bfe5909b91816901d12ffb360a8a26
+S6,VAR-d16,Koala,1,6,FDPT-AR,media/gallery/s6/03-fd.jpg,3ad8b00615e274f9f2c73f5cb83f823ed9f71b48c4433e67d6525f60fb0c72ba
+S6,VAR-d16,Koala,2,1,Pretrained,media/gallery/s6/04-base.jpg,be395721707bc6f49777e86776e53dffdc90e98d477c2e2d11115ce7771b6812
+S6,VAR-d16,Koala,2,2,Pretrained,media/gallery/s6/05-base.jpg,55947af351d773d8661abfa3a814df11346d30047f031595726c03f9d35d8d80
+S6,VAR-d16,Koala,2,3,Pretrained,media/gallery/s6/06-base.jpg,cefe4369525deb3aa670938319fdd5813b595bdfae2fcbe4345c149c8b0ccb0a
+S6,VAR-d16,Koala,2,4,FDPT-AR,media/gallery/s6/04-fd.jpg,ccc5ed1f7294f5e55ab97df19d59b1699e73e0875223560bfef0eaf8a6171182
+S6,VAR-d16,Koala,2,5,FDPT-AR,media/gallery/s6/05-fd.jpg,066439fccbb88fcbbb4461b1aad29191e1b03782f6bdbe3859e7a6f3a765c70d
+S6,VAR-d16,Koala,2,6,FDPT-AR,media/gallery/s6/06-fd.jpg,a7fbbf2d1108842dae1b62da5fc86fecb5d1aabf7b9fb4bca06cfeb5d488e8f2
+S6,VAR-d16,Hot air balloon,3,1,Pretrained,media/gallery/s6/07-base.jpg,696f42a4b2ebbcdf8469589c0d10b976537f6455ab5fe7bc92b1a5a32d8a3d25
+S6,VAR-d16,Hot air balloon,3,2,Pretrained,media/gallery/s6/08-base.jpg,0d76b549458e4a251160b9c435cec690d5f89f0367c87edba4eb5cce75603d23
+S6,VAR-d16,Hot air balloon,3,3,Pretrained,media/gallery/s6/09-base.jpg,09426449d54cadf596fea8223ce0899c6ea02a0063c715f873912c862206cfd0
+S6,VAR-d16,Hot air balloon,3,4,FDPT-AR,media/gallery/s6/07-fd.jpg,48ea61913ff71b593a8c362053fea2efccc61844521a5ce835944f6b7bc933f3
+S6,VAR-d16,Hot air balloon,3,5,FDPT-AR,media/gallery/s6/08-fd.jpg,91d23fa8e5ab53d7341a4f615d66ae5c53c947aeb38c7af6331e733f62ca6619
+S6,VAR-d16,Hot air balloon,3,6,FDPT-AR,media/gallery/s6/09-fd.jpg,38bfc404d82a4fadeca98fd4d735c27e20edf6fb253f714cc39f39d1cf4f4095
+S6,VAR-d16,Hot air balloon,4,1,Pretrained,media/gallery/s6/10-base.jpg,ad6847e7d637d598499cba78d1972b5ced1634825b3628ea458e9bf35715a216
+S6,VAR-d16,Hot air balloon,4,2,Pretrained,media/gallery/s6/11-base.jpg,02a96a3ba12e2678ff3349bdc74ef9d591a627c9ecca617c924ffa0e0f08d34d
+S6,VAR-d16,Hot air balloon,4,3,Pretrained,media/gallery/s6/12-base.jpg,d7b58f78b9e4bc42cc722f049a704ab623535eff3381a59e93335f3470b964ab
+S6,VAR-d16,Hot air balloon,4,4,FDPT-AR,media/gallery/s6/10-fd.jpg,59319669e3f97a5cf710e6a9191ed2dc601503a1ace6a2d66428dcb8b361a965
+S6,VAR-d16,Hot air balloon,4,5,FDPT-AR,media/gallery/s6/11-fd.jpg,564e1697c9df100f71e714f893b03811e738ae2d082f4e2e67ba65b3168b27dc
+S6,VAR-d16,Hot air balloon,4,6,FDPT-AR,media/gallery/s6/12-fd.jpg,52e36cf3a33277e3bde81bbcfe488bd8d3a22570792a4ad3d6ca58d1b3309812
+S6,VAR-d16,Crane,5,1,Pretrained,media/gallery/s6/13-base.jpg,2e997d13c74d496be3d058ca0fea8019e1e63e5f2b0f18d64cd7aa465e9becb3
+S6,VAR-d16,Crane,5,2,Pretrained,media/gallery/s6/14-base.jpg,7539cd010245bd7430e1309334592395420bd3837388fa5dce58d6439c94e781
+S6,VAR-d16,Crane,5,3,Pretrained,media/gallery/s6/15-base.jpg,fc19bdfe5fef044abeb5596d55f71d5185f92665ec7ccba1840c689841d11be2
+S6,VAR-d16,Crane,5,4,FDPT-AR,media/gallery/s6/13-fd.jpg,b817896f8dbd235056952fe304f4686dc2fc961ea5ac388b3aeb71a27bbab693
+S6,VAR-d16,Crane,5,5,FDPT-AR,media/gallery/s6/14-fd.jpg,6dd0a70dbfabf085bfabc23fc32285f6551c147a4ca3dd0efb545bab33eddf65
+S6,VAR-d16,Crane,5,6,FDPT-AR,media/gallery/s6/15-fd.jpg,6afebbc98fe012bcc5e99cbf262afcb65ff821456de5fdedeea1ad53aa6363c6
+S6,VAR-d16,Crane,6,1,Pretrained,media/gallery/s6/16-base.jpg,8f85827ec3c452b314262c280eefbc55eb822e8649cddc1da2c56017e69dfa11
+S6,VAR-d16,Crane,6,2,Pretrained,media/gallery/s6/17-base.jpg,ed6be254c9acb0aef45eac7d3f9aeed7876867feeafad97bb55194dd26e8963a
+S6,VAR-d16,Crane,6,3,Pretrained,media/gallery/s6/18-base.jpg,aefc92d815db1b73172f5a769acaffe193a1099cbde5e39e44afe9315561442e
+S6,VAR-d16,Crane,6,4,FDPT-AR,media/gallery/s6/16-fd.jpg,d6037a11278d6abe4f2b72d4a627e5332baea82746784f0caf256e7a6506c76e
+S6,VAR-d16,Crane,6,5,FDPT-AR,media/gallery/s6/17-fd.jpg,5e80ec85f2f96f439618dcf7e0cd5416d3f3ab202b9aa1aacdc8a5e5e9ce4ec7
+S6,VAR-d16,Crane,6,6,FDPT-AR,media/gallery/s6/18-fd.jpg,638c6d6929e5b2dc58a5847536026306e0d0f39e29931f3a8f10e4ec2319c154
+S6,VAR-d16,Fountain,7,1,Pretrained,media/gallery/s6/19-base.jpg,47e27393a1841cccd783529b1d50a884be1024747d903dd406e49edd162b55a7
+S6,VAR-d16,Fountain,7,2,Pretrained,media/gallery/s6/20-base.jpg,c500afe68b695eb7edbb8cd318f576039ce47ef2734c3279606339ce6f1730fe
+S6,VAR-d16,Fountain,7,3,Pretrained,media/gallery/s6/21-base.jpg,2b3d3a77defa75852f63fd8b3f9a42434adbe129f58e5ac9d2527738ec604edc
+S6,VAR-d16,Fountain,7,4,FDPT-AR,media/gallery/s6/19-fd.jpg,18ca4ed41fdf5b2cec048a56da7bb20603046f573789f42b1e65a2b0073cf58d
+S6,VAR-d16,Fountain,7,5,FDPT-AR,media/gallery/s6/20-fd.jpg,ea41e47682e423af7a16a64f9a1d54dc2e52c91390a383c408e4d55b69a4e8d8
+S6,VAR-d16,Fountain,7,6,FDPT-AR,media/gallery/s6/21-fd.jpg,d6866abce3c0f01bde3fef3953e924fcd428307fce18b5c2deb52863964d3843
+S6,VAR-d16,Fountain,8,1,Pretrained,media/gallery/s6/22-base.jpg,60990725a504d568015ed5cd41d18579d444bc0e9fde482fa7fd77a9e7ccf0ba
+S6,VAR-d16,Fountain,8,2,Pretrained,media/gallery/s6/23-base.jpg,f611777425c8c758ca6eb483689f8544359884065e6579e0621a33fee106d3cb
+S6,VAR-d16,Fountain,8,3,Pretrained,media/gallery/s6/24-base.jpg,b0390488e09680b956f3f10207926063f403970e09580bbbfd60777c768b0beb
+S6,VAR-d16,Fountain,8,4,FDPT-AR,media/gallery/s6/22-fd.jpg,e620a067c9c0f7cdfcffa057da33b183b0da61654d4fff594f42351a18d560b5
+S6,VAR-d16,Fountain,8,5,FDPT-AR,media/gallery/s6/23-fd.jpg,887083d99cf54c0a002bfe4d614cfda83e9341c89fface9e1468b4f2c267e4dd
+S6,VAR-d16,Fountain,8,6,FDPT-AR,media/gallery/s6/24-fd.jpg,5b8c9e72d08c227792f416efa9c8378c4060ae5de7c2e4c102297d34268a27e5
+S7,VAR-d20,Koala,1,1,Pretrained,media/gallery/s7/01-base.jpg,fb132e9bf0dfa73957d1aeb2eed5060bb8a66d429e1763b1ebb60ed9a29bb0a8
+S7,VAR-d20,Koala,1,2,Pretrained,media/gallery/s7/02-base.jpg,57581bccb724089cc6b6931a13439052da5ad47d03422ab058b3b358547b8ba0
+S7,VAR-d20,Koala,1,3,Pretrained,media/gallery/s7/03-base.jpg,bcd684598dfa558740aef6c37b1a25a5897c6be050dcb1e3f062ab39abf28368
+S7,VAR-d20,Koala,1,4,FDPT-AR,media/gallery/s7/01-fd.jpg,be0b9a08b6c8ca1ad797134d6ff0dac65c6ef35c3e003ea72533c8c943dbf596
+S7,VAR-d20,Koala,1,5,FDPT-AR,media/gallery/s7/02-fd.jpg,7f4adeabc90aa3b3636be77a2d3728387cfe0f994f893ac94735d6b265a46c67
+S7,VAR-d20,Koala,1,6,FDPT-AR,media/gallery/s7/03-fd.jpg,14aa4535d9744eaffaf1b951128d1b4f28b5f2d1e0af5e32580d921b983355b2
+S7,VAR-d20,Koala,2,1,Pretrained,media/gallery/s7/04-base.jpg,35edea764204ecc0c5742890aa4c73010a1a5350f69350de99b774e7d968472b
+S7,VAR-d20,Koala,2,2,Pretrained,media/gallery/s7/05-base.jpg,b8b5de78ba7599b4261623a86fb6c4a273863425cce8af4b4be01d3b909a69c0
+S7,VAR-d20,Koala,2,3,Pretrained,media/gallery/s7/06-base.jpg,5a1d8c0d92315c4c3c64b365a04cca9806c3ef8dda4ce25e4106845de6f5866c
+S7,VAR-d20,Koala,2,4,FDPT-AR,media/gallery/s7/04-fd.jpg,1c6581862d22eee65b5372d6be0812f6a043cb14be2566a87071fa44a95e6c79
+S7,VAR-d20,Koala,2,5,FDPT-AR,media/gallery/s7/05-fd.jpg,a26429c73aea2197a77953fb43ade836cf8d3b3956452ec04a528765efac17d4
+S7,VAR-d20,Koala,2,6,FDPT-AR,media/gallery/s7/06-fd.jpg,77f96c66f185e2fa2e327b982d1a512652886152ed506efd00e3156e15825a73
+S7,VAR-d20,Hot air balloon,3,1,Pretrained,media/gallery/s7/07-base.jpg,ce0b4c69d8d6f71b7d1c3f463d88340bb6a9108cc53375aaddc3a3cb76298694
+S7,VAR-d20,Hot air balloon,3,2,Pretrained,media/gallery/s7/08-base.jpg,350cc2ff309e8afb9a097d2312c5e749bbe624d3b5961bd6047de1598c23bc72
+S7,VAR-d20,Hot air balloon,3,3,Pretrained,media/gallery/s7/09-base.jpg,44d38f7cf3fa6f8b4d8067de2374bce62a80c1a4e9c977d5a12a3c702418a29c
+S7,VAR-d20,Hot air balloon,3,4,FDPT-AR,media/gallery/s7/07-fd.jpg,856450fb33f58bac86ee31f0a47758af7f3ed4e1a4723b8ff7077d2d45983047
+S7,VAR-d20,Hot air balloon,3,5,FDPT-AR,media/gallery/s7/08-fd.jpg,aff38a715ca783c0d470356513aeb624d7e38b7fbfc5797ff6c0ef5c2ef0ef54
+S7,VAR-d20,Hot air balloon,3,6,FDPT-AR,media/gallery/s7/09-fd.jpg,3e78cb91de9a9fcc7161bdc74e6413c8a7429cbc049d713850f66d5b39f2af96
+S7,VAR-d20,Hot air balloon,4,1,Pretrained,media/gallery/s7/10-base.jpg,d7c253ff4b0cd213828523aedfdd7994e72e70ab5fec85e0f9528f71efaf7275
+S7,VAR-d20,Hot air balloon,4,2,Pretrained,media/gallery/s7/11-base.jpg,1e2793ee818c57cf00b776f76d5413a5bcb5162ff4c97ecb6a21072f9ab6cca9
+S7,VAR-d20,Hot air balloon,4,3,Pretrained,media/gallery/s7/12-base.jpg,565426933a4888974cf81eacc9f17778e1d195637dd51d4d2b7ed9ee97426853
+S7,VAR-d20,Hot air balloon,4,4,FDPT-AR,media/gallery/s7/10-fd.jpg,1a1d8e46d8ab3f358cf1520cbd3c227bc9c12e4fe4b66bb1ebfc3497446d0f30
+S7,VAR-d20,Hot air balloon,4,5,FDPT-AR,media/gallery/s7/11-fd.jpg,3dfb0124d08888305de41c066390c08caa92b49c1b784991a86cf76fe431a116
+S7,VAR-d20,Hot air balloon,4,6,FDPT-AR,media/gallery/s7/12-fd.jpg,86b858b965e68097f49d713c216dcb96cadbfd8bb956cbc0197a42fcc65a4f16
+S7,VAR-d20,Crane,5,1,Pretrained,media/gallery/s7/13-base.jpg,365d81038a703151d3a3507ee2370574d2452346a6c7f38697b8e04b434db35f
+S7,VAR-d20,Crane,5,2,Pretrained,media/gallery/s7/14-base.jpg,b07136b2bc33391c375a453321a35a9ce05055250c0181f3146b488554c58617
+S7,VAR-d20,Crane,5,3,Pretrained,media/gallery/s7/15-base.jpg,4c71dbca3207686e741abbe127c1ff0875a72858d89940d06cdc459511f162c2
+S7,VAR-d20,Crane,5,4,FDPT-AR,media/gallery/s7/13-fd.jpg,ab3c188e58b2e44b1d1ca0e2a4223298347a5d2a7e1ca025f05059cb86389f5e
+S7,VAR-d20,Crane,5,5,FDPT-AR,media/gallery/s7/14-fd.jpg,1665ba977ca10cbebbb6bb148ff3865a470cce4542b04d34a163b1a4dc87e982
+S7,VAR-d20,Crane,5,6,FDPT-AR,media/gallery/s7/15-fd.jpg,dc9575f40d44cda2cb42c90550d5b4cf9edd580e65fe9130c0f223a044a7cbaf
+S7,VAR-d20,Crane,6,1,Pretrained,media/gallery/s7/16-base.jpg,0c0336c192e46ab70d2921d5b87d57db8a1bb8d9133f191e06a99692fa49d710
+S7,VAR-d20,Crane,6,2,Pretrained,media/gallery/s7/17-base.jpg,27945637020ea480691111e765271a01e342ea19ae4f58193ea5905b315707d2
+S7,VAR-d20,Crane,6,3,Pretrained,media/gallery/s7/18-base.jpg,d184ba171f91930dfca6bf605cb35fc78900c698c8899dc24aec49d6bd27df66
+S7,VAR-d20,Crane,6,4,FDPT-AR,media/gallery/s7/16-fd.jpg,2061d377947790b22427830c63286f40ddea7ca6bb5eb408c2e12ccceed70010
+S7,VAR-d20,Crane,6,5,FDPT-AR,media/gallery/s7/17-fd.jpg,73c85aa91df61b963df15d4ce69344658e53d116b9bbf859100829cdc4f343a6
+S7,VAR-d20,Crane,6,6,FDPT-AR,media/gallery/s7/18-fd.jpg,ac0333629aad30cd4c161a4c53115d8ee1bedf1a719ef7628bcf2b2f7a30fccf
+S7,VAR-d20,Fountain,7,1,Pretrained,media/gallery/s7/19-base.jpg,90f10f6e977a6b907e16b5775820915f594fccdbe51474802c378e998e33140d
+S7,VAR-d20,Fountain,7,2,Pretrained,media/gallery/s7/20-base.jpg,af47bde66356614e72ae461e94aff8ec064f67e61fd8d7cb7e145f215de3ae75
+S7,VAR-d20,Fountain,7,3,Pretrained,media/gallery/s7/21-base.jpg,773f5b837bbb8bb0c02fdc24f1f7f054ae5e6d8ffda5eae98baba1f4f7523032
+S7,VAR-d20,Fountain,7,4,FDPT-AR,media/gallery/s7/19-fd.jpg,2fbcfe13a101fe781cae16369fea19dc2965e8a0bdf38e270771847ed00b7bbf
+S7,VAR-d20,Fountain,7,5,FDPT-AR,media/gallery/s7/20-fd.jpg,942e538c2067b2df7e9688577e7b2442460b59549c7106dfd49ad1eb11b75f38
+S7,VAR-d20,Fountain,7,6,FDPT-AR,media/gallery/s7/21-fd.jpg,771730fd3163b39a7e73aea467304beeb9a982d9a03fae94d4d49119234c85cb
+S7,VAR-d20,Fountain,8,1,Pretrained,media/gallery/s7/22-base.jpg,8a1864c0c270c24e0daa799735e1ec31b77d17084f77192a06f9ac6ee9888386
+S7,VAR-d20,Fountain,8,2,Pretrained,media/gallery/s7/23-base.jpg,76561ffb39a5531ff35f733b8c9ce36a433b0215b46cb411a41ab4744e3e4752
+S7,VAR-d20,Fountain,8,3,Pretrained,media/gallery/s7/24-base.jpg,73d8392c53668fdcc702c2d973990a5f4a91358cb1198ad84a3701c362241f34
+S7,VAR-d20,Fountain,8,4,FDPT-AR,media/gallery/s7/22-fd.jpg,ad7da86374d36b07f33b24b262cd75e87dc76e176f69facc5b405f3ed345ffd2
+S7,VAR-d20,Fountain,8,5,FDPT-AR,media/gallery/s7/23-fd.jpg,2a73b792212d2699038a9f9407d5eddc9c6608a438ad5b89f07a93575f5d7f6c
+S7,VAR-d20,Fountain,8,6,FDPT-AR,media/gallery/s7/24-fd.jpg,4f5f8cd29ef9d3969d0b3763c3c24a5d0dd2659d470ce867a00ad05be64683cf
+S8,VAR-d24,Koala,1,1,Pretrained,media/gallery/s8/01-base.jpg,424e05823c0a658917577788a95b0a16a6d13ea90a818944bdc12c743b3d4946
+S8,VAR-d24,Koala,1,2,Pretrained,media/gallery/s8/02-base.jpg,640e5f6449197db74935b1bd07b08f8e1e62cfe4894d2468081403dd0b1eb703
+S8,VAR-d24,Koala,1,3,Pretrained,media/gallery/s8/03-base.jpg,e4634fd655c100c452bfacc3d3a6c4c65f102b01e7e5399564654cca73f8c372
+S8,VAR-d24,Koala,1,4,FDPT-AR,media/gallery/s8/01-fd.jpg,05eeb5b5fb595c9b4c5e84eb2c9327911ac55c607a687b5973ac576f65690a88
+S8,VAR-d24,Koala,1,5,FDPT-AR,media/gallery/s8/02-fd.jpg,717fa45b0af3d18e06a5d9f57ea8a9056f1f64f8e72d2689c499065d6fbc5697
+S8,VAR-d24,Koala,1,6,FDPT-AR,media/gallery/s8/03-fd.jpg,ffcb1d3f62a2bc4c47bd5f8d93347405b0b9aceb413adc27a96d538edf55fb7c
+S8,VAR-d24,Koala,2,1,Pretrained,media/gallery/s8/04-base.jpg,8cc295135af89024022e59308feeab2ba87c4eb61fd5dc1ea52e003f80c8296b
+S8,VAR-d24,Koala,2,2,Pretrained,media/gallery/s8/05-base.jpg,e3a96adcca24972f07d7b2ab29b0e9a18679d8cc61d8d73f43866fc5ce224eca
+S8,VAR-d24,Koala,2,3,Pretrained,media/gallery/s8/06-base.jpg,69472f656d2b881f04b65e217c020503413900ab39bd08f7cf2fcd4e5f59ca7d
+S8,VAR-d24,Koala,2,4,FDPT-AR,media/gallery/s8/04-fd.jpg,c251a4ffe845eeb64c795c2fd73554e34c6f4d562d4637989140adc2a20793ba
+S8,VAR-d24,Koala,2,5,FDPT-AR,media/gallery/s8/05-fd.jpg,60d2a8bf70adc7159198a7bf36e02a3a60d2aa482f392f5e6ca94cdd39c776b6
+S8,VAR-d24,Koala,2,6,FDPT-AR,media/gallery/s8/06-fd.jpg,7c1fe71f5e63e4c10981a55ff4ebaf3da3f4771557cab22d7bbff6c4448e1812
+S8,VAR-d24,Hot air balloon,3,1,Pretrained,media/gallery/s8/07-base.jpg,6328ddfa184c5f87f11046c874f9d6a6733e5b8c36008ddaa7275cd0f174f19f
+S8,VAR-d24,Hot air balloon,3,2,Pretrained,media/gallery/s8/08-base.jpg,9019e33b3477f619de7f4f264a06c4489da0e50ea01cf7897969aead2298b3c0
+S8,VAR-d24,Hot air balloon,3,3,Pretrained,media/gallery/s8/09-base.jpg,4d630f35c4269527ac5b8a45d28f7eaa45e03f2c7909e6924125e020c23e04b3
+S8,VAR-d24,Hot air balloon,3,4,FDPT-AR,media/gallery/s8/07-fd.jpg,e7094ee6a971be8839b715cde0f31156be91dffb599e8adcad667262c4bc50c7
+S8,VAR-d24,Hot air balloon,3,5,FDPT-AR,media/gallery/s8/08-fd.jpg,927177063e02b67a36e6a7715428253ba4f551b69c796d61ef3ea3221837e5e9
+S8,VAR-d24,Hot air balloon,3,6,FDPT-AR,media/gallery/s8/09-fd.jpg,f699980d7b15214d927acd18826027fc52dcb6db80c8815843d117b2ce37bad4
+S8,VAR-d24,Hot air balloon,4,1,Pretrained,media/gallery/s8/10-base.jpg,6f5997ba0815bcf349c877366f72fa6e0a80725f3d5350371d8f352c00360093
+S8,VAR-d24,Hot air balloon,4,2,Pretrained,media/gallery/s8/11-base.jpg,e528e64cd4e69ecbcf77e2265842ec28c1ce268a7a32db212f0f47c46981d54a
+S8,VAR-d24,Hot air balloon,4,3,Pretrained,media/gallery/s8/12-base.jpg,26309f9f90343be46acd465d6c35b5b7e04243abe27e5f39118cd0ce712137f0
+S8,VAR-d24,Hot air balloon,4,4,FDPT-AR,media/gallery/s8/10-fd.jpg,95f769a36f5d090d2bb383c419893ea67a4e7640d08218f070e732caf340d9b7
+S8,VAR-d24,Hot air balloon,4,5,FDPT-AR,media/gallery/s8/11-fd.jpg,078d21573fead3404cdd328e7660dc4e8471517907393ae18d3569328a9bf4d8
+S8,VAR-d24,Hot air balloon,4,6,FDPT-AR,media/gallery/s8/12-fd.jpg,003adec6bc4026ef8933c0407ab3519859695e1c7595b8c39bc5ad57d819266c
+S8,VAR-d24,Crane,5,1,Pretrained,media/gallery/s8/13-base.jpg,c98d5c42bc3ea373841e3228e33112b8dd2f06de6040e564ac6eb8e0270cf89e
+S8,VAR-d24,Crane,5,2,Pretrained,media/gallery/s8/14-base.jpg,eeb7667aea050e29886a0929338ebb54535437a7520238eed72a560c41fcdfb7
+S8,VAR-d24,Crane,5,3,Pretrained,media/gallery/s8/15-base.jpg,b2742ec236fcacda49b62d447e78836278e4d9a29d6ec3d59648cba268a5eab5
+S8,VAR-d24,Crane,5,4,FDPT-AR,media/gallery/s8/13-fd.jpg,8124dde21c3881c8e5136adf6f4e169c2c4a8bd4116aadbb416622d980c954b1
+S8,VAR-d24,Crane,5,5,FDPT-AR,media/gallery/s8/14-fd.jpg,acdfed005d55f5cf70c96874d1fd5f289003b35d9067596759ba0f1ca3b65c42
+S8,VAR-d24,Crane,5,6,FDPT-AR,media/gallery/s8/15-fd.jpg,d28d698c863377877e2e9c0a4f772822aa8d104cfd7c62284cf0d2a0e04fff0c
+S8,VAR-d24,Crane,6,1,Pretrained,media/gallery/s8/16-base.jpg,709f57d75454d9c2de3d9fc94011a6bcb94e15aafea3f20c6f843e0ede65e776
+S8,VAR-d24,Crane,6,2,Pretrained,media/gallery/s8/17-base.jpg,1ec5b844575f2437fd67afd78d4f0f9e864671fe6726ad4ac148b07cab73d530
+S8,VAR-d24,Crane,6,3,Pretrained,media/gallery/s8/18-base.jpg,346ea91aee046c4e3d7972f4ac8ba4674cf341eaaa31f64ba51c90f631c58633
+S8,VAR-d24,Crane,6,4,FDPT-AR,media/gallery/s8/16-fd.jpg,f6dbb2bbdb0b1ec619828febf34455d71d0014587ba1089f19c21ba0237c23c3
+S8,VAR-d24,Crane,6,5,FDPT-AR,media/gallery/s8/17-fd.jpg,0805c3efe2dab1048628fc754f6128f3a5365ae4ce0ca71f3475578589e8b743
+S8,VAR-d24,Crane,6,6,FDPT-AR,media/gallery/s8/18-fd.jpg,09d855056676d7c6b0a7820787b446fa0b390162af53d822e8ee9662798bc777
+S8,VAR-d24,Fountain,7,1,Pretrained,media/gallery/s8/19-base.jpg,5bc960825c224759505d759bcdcd696187b2e5a98d8554892ee6bc56f32a5f28
+S8,VAR-d24,Fountain,7,2,Pretrained,media/gallery/s8/20-base.jpg,63bd3e6a9f1dea5e1d328b492836906023aa748f5354e4f2fd3cdf78aa435838
+S8,VAR-d24,Fountain,7,3,Pretrained,media/gallery/s8/21-base.jpg,3c2b7daee090629e0dbdebe289b40f2f8f222bae55f63ef0d0eca490086a9a02
+S8,VAR-d24,Fountain,7,4,FDPT-AR,media/gallery/s8/19-fd.jpg,e67048d6cce6590d304a3c83367b5410b3990b171d72da74bec6fc207cb151e1
+S8,VAR-d24,Fountain,7,5,FDPT-AR,media/gallery/s8/20-fd.jpg,19daa898f8f9cda3c44573e167e79c39e70576ffc5ee5db335f8e7ec0b9b409b
+S8,VAR-d24,Fountain,7,6,FDPT-AR,media/gallery/s8/21-fd.jpg,84a4ba21aff25c7f09bb462a81f49e55b7660f64f4525ac0534dffd67894d34e
+S8,VAR-d24,Fountain,8,1,Pretrained,media/gallery/s8/22-base.jpg,b79ff1188eeed4e56797d446a0a103304da926b8b7cda38a968e57cb3db994a3
+S8,VAR-d24,Fountain,8,2,Pretrained,media/gallery/s8/23-base.jpg,aca1108cc1a9d3bde7d7ea7d9a32162d6178137144f0bba8621d71ffd1d33901
+S8,VAR-d24,Fountain,8,3,Pretrained,media/gallery/s8/24-base.jpg,ec73f7e6e20e20a021612a8c31149d67474e7c842732b105f0f84486ee3c3723
+S8,VAR-d24,Fountain,8,4,FDPT-AR,media/gallery/s8/22-fd.jpg,7852b7827ad09d31584dde1e1c623e0eb3fcbd1b316abcce63ce891e21e06686
+S8,VAR-d24,Fountain,8,5,FDPT-AR,media/gallery/s8/23-fd.jpg,87217d69ecdd5b16282cd2ac31d774147474466204b3906823f2b77c02a87976
+S8,VAR-d24,Fountain,8,6,FDPT-AR,media/gallery/s8/24-fd.jpg,566e4403aaabc20ed646cd710b5c1beae561780afae0946c542822cfc90c9961

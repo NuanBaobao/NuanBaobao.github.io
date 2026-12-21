@@ -1,0 +1,165 @@
+#benchmark {
+  margin-top: clamp(28px, 3vw, 48px);
+  --dot: 10px;
+}
+#benchmark .metric-bar,
+#benchmark .metric-switch {
+  display: flex;
+  align-items: center;
+}
+#benchmark .metric-bar {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+#benchmark .metric-switch {
+  border: 1px solid var(--line);
+  border-radius: 40px;
+  padding: 3px;
+}
+#benchmark button {
+  font: 600 15px/1.2 Inter, sans-serif;
+  border: 0;
+  border-radius: 40px;
+  min-width: 96px;
+  height: 41px;
+  padding: 0 20px;
+  color: var(--muted);
+  background: transparent;
+  cursor: pointer;
+}
+#benchmark button:hover { color: var(--fg); }
+#benchmark button[aria-pressed="true"] {
+  color: var(--bg);
+  background: var(--mint);
+}
+#benchmark button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+#benchmark sub { font-size: .72em; line-height: 0; }
+#benchmark .mean-reduction { color: var(--muted); font-size: 15px; }
+#benchmark .mean-reduction strong {
+  color: var(--mint);
+  font: 550 clamp(28px, 2.75vw, 42px)/1 var(--display);
+  letter-spacing: -.045em;
+  margin-right: 5px;
+  vertical-align: -.09em;
+}
+#benchmark table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  border-block: 1px solid var(--line);
+  font-size: clamp(15px, 1.14vw, 17px);
+  color: var(--fg);
+}
+#benchmark th, #benchmark td {
+  text-align: right;
+  vertical-align: middle;
+  white-space: nowrap;
+  padding: 0;
+  width: 8em;
+  height: clamp(48px, 4vw, 60px);
+  font-weight: 500;
+}
+#benchmark th:first-child { text-align: left; width: 10em; }
+#benchmark thead {
+  color: var(--muted);
+  border-bottom: 1px solid var(--line);
+}
+#benchmark thead th { font-size: .87em; }
+#benchmark thead th span:last-child { display: none; }
+#benchmark tbody td { font-family: var(--mono); font-size: .94em; }
+#benchmark tbody tr + tr { border-top: 1px solid #ffffff0e; }
+#benchmark tbody tr:hover { background: #ffffff04; }
+#benchmark .base { color: var(--muted); }
+#benchmark .post { color: var(--mint); }
+#benchmark .scale { width: auto; }
+#benchmark .scale > div { position: relative; height: 100%; }
+#benchmark thead .scale > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font: 500 12px/1 var(--mono);
+}
+#benchmark .scale span { width: 0; display: flex; justify-content: center; }
+#benchmark tbody .scale > div {
+  background: linear-gradient(90deg, #ffffff11 1px, transparent 1px) 0 0 / calc(100% / 6) 100%;
+  box-shadow: inset -1px 0 #ffffff11;
+}
+#benchmark .scale i {
+  position: absolute;
+  top: calc(50% - 1px);
+  height: 2px;
+  background: linear-gradient(90deg, var(--mint), var(--muted));
+  transition: left .38s ease, right .38s ease;
+}
+#benchmark .scale i::before,
+#benchmark .scale i::after,
+#benchmark th:is(.base, .post)::before {
+  content: "";
+  display: inline-block;
+  box-sizing: border-box;
+  width: var(--dot);
+  height: var(--dot);
+  border-radius: 50%;
+  border: 2px solid var(--muted);
+  background: var(--bg);
+}
+#benchmark th:is(.base, .post)::before { margin-right: 7px; }
+#benchmark .scale i::before, #benchmark .scale i::after {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+#benchmark .scale i::after { left: 100%; }
+#benchmark .scale i::before, #benchmark th.post::before {
+  left: 0;
+  border-color: var(--mint);
+  background: var(--mint);
+}
+#benchmark .benchmark-notes {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 6%;
+}
+#benchmark .benchmark-notes p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.65;
+}
+@media (max-width: 820px) {
+  #benchmark { --dot: 8px; }
+  #benchmark table, #benchmark thead, #benchmark tbody { display: block; }
+  #benchmark tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 7em 6em 6.5em;
+    padding: 10px 0 6px;
+  }
+  #benchmark th, #benchmark td, #benchmark th:first-child {
+    height: auto;
+    width: auto;
+  }
+  #benchmark .scale {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    height: 24px;
+    margin: 2px 8px 0;
+  }
+  #benchmark tbody .scale > div {
+    background: linear-gradient(0deg, #ffffff13, #ffffff13) center / 100% 1px no-repeat;
+    box-shadow: none;
+  }
+  #benchmark .benchmark-notes { grid-template-columns: 1fr; }
+}
+@media (max-width: 510px) {
+  #benchmark .metric-bar { gap: 20px; }
+  #benchmark table { font-size: 14px; }
+  #benchmark tr { grid-template-columns: minmax(0, 1fr) 4.3em 4.3em 4.6em; }
+  #benchmark thead th span:first-child { display: none; }
+  #benchmark thead th span:last-child { display: inline; }
+  #benchmark th:is(.base, .post)::before { margin-right: 4px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #benchmark .scale i { transition: none; }
+}
